@@ -1,0 +1,4 @@
+model_config,n_seeds,acc_mean_pct,acc_std_pct,acc_se_pct,strict_exact_pct,invalid_pct,pred_pos_pct,wall_time_sec,reviews_per_sec,model_load_sec,peak_vram_gb
+Qwen3.5-4B (greedy_T0),1,95.1,0.0,0.341,99.9,0.1,51.98,95.398,41.93,61.1,34.1
+Granite-4.2-3B (greedy_T0),1,94.58,0.0,0.358,99.8,0.2,50.7,39.602,101.01,68.24,34.68
+Granite-4.2-3B (T1.0_p0.95_k-1_ibm_preset),3,94.38,0.047,0.366,99.45,0.443,50.54,39.53,101.16,68.24,34.68

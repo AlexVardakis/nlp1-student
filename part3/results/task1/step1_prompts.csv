@@ -1,0 +1,3 @@
+prompt_id,accuracy_pct,accuracy_se_pct,strict_exact_pct,invalid_pct,pred_pos_pct,wall_time_sec,reviews_per_sec
+P1_minimal,95.15,0.48,100.0,0.0,51.45,25.961,77.04
+P3_criteria,94.9,0.492,100.0,0.0,51.5,27.867,71.77

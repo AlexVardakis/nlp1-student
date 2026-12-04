@@ -1,0 +1,3 @@
+config,n_seeds,acc_mean_pct,acc_std_pct,acc_per_seed_pct,invalid_mean_pct,pred_pos_mean_pct,seed_any_flip_pct,seed_pairwise_flip_pct,mean_rev_per_sec
+Granite (greedy_T0),1,94.85,0.0,[94.85],0.25,51.35,0.0,0.0,99.76
+Granite (T1.0_p0.95_k-1_ibm_preset),3,94.87,0.321,"[95.1, 95.0, 94.5]",0.567,51.22,2.05,1.383,97.02

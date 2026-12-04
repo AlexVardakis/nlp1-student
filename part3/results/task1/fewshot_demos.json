@@ -1,0 +1,30 @@
+{
+  "setA_pos": {
+    "train_index": 14930,
+    "label": 1,
+    "label_str": "Positive",
+    "word_count": 82,
+    "text_clean": "To me, the final scene, in which Harris responds to the press corp, is worthy of viewing this intelligent and timeless slice of politics(especially the campaign phase). If only the \"real-life\" pols would respond in the intelligent, articulate manner as did Mr Harris,then the arrogant, self-serving members of the press would perhaps think twice before surfacing irrelevant, confrontational \"garbage\" that has absolutely nothing to do with a candidates abilities to effectively handle the challenges of the office for which he/she is pursuing."
+  },
+  "setA_neg": {
+    "train_index": 6079,
+    "label": 0,
+    "label_str": "Negative",
+    "word_count": 126,
+    "text_clean": "I have to say as being a fan of the man who created Halloween/The Fog/Christine/The Thing - probably his best films. Then you got this POS. I can't logically think he put any effort at all into this like he did with Cigarette Burns. At least his son made a decent soundtrack. You have to look at this from the standpoint that it didn't seem like a movie. It looked as if someone else directed it for one thing. I won't believe Carpenter put any effort into this at all. I was just listening to his old school H2/H3/The Fog soundtrack and it was awesome, especially for the times. He was using a style that no one had and it worked so well for his films."
+  },
+  "setB_pos": {
+    "train_index": 17606,
+    "label": 1,
+    "label_str": "Positive",
+    "word_count": 100,
+    "text_clean": "I have watched this movie well over 100-200 times, and I love it each and every time I watched it. Yes, it can be very corny but it is also very funny and enjoyable. The camp shown in the movie is a real camp that I actually attended for 7 years and is portrayed as camp really is, a great place to spend the summer. Everyone who has ever gone to camp, wanted to go to camp, or has sent a child to camp should see this movie because it'll bring back wonderful memories for you and for your kids."
+  },
+  "setB_neg": {
+    "train_index": 10945,
+    "label": 0,
+    "label_str": "Negative",
+    "word_count": 98,
+    "text_clean": "Worst movie I have seen since Gingerale Afternoon. I suppose that this is a horror/comedy. I pretty much predicted every scene in this movie. The special-effects were not so special. I believe that I could come up with as good of effects from what I have lying around the house. I wish I could have something good to say about this movie, but I am afraid that I don't. Even Coolio should be ashamed of appearing in such a turkey. I do, after a little thought, have one thing good to say about this movie - it ended."
+  }
+}

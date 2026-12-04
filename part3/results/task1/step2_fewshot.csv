@@ -1,0 +1,7 @@
+shot_name,accuracy_pct,accuracy_se_pct,strict_exact_pct,invalid_pct,pred_pos_pct,wall_time_sec,reviews_per_sec
+0shot,95.15,0.48,100.0,0.0,51.45,25.961,77.04
+1shot_pos,94.45,0.512,99.95,0.05,49.75,35.32,56.62
+1shot_neg,95.35,0.471,99.8,0.2,51.4,38.8,51.55
+2shot_setA_pos_neg,95.5,0.464,99.85,0.15,53.15,48.189,41.5
+2shot_setA_neg_pos,95.45,0.466,99.9,0.1,51.7,48.188,41.5
+2shot_setB_pos_neg,95.05,0.485,99.9,0.1,53.45,46.553,42.96

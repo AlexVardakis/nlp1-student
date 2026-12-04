@@ -26,4 +26,12 @@ part2/results/sentiment/**/*.pt
 part2/results/sentiment/**/*.npz
 part2/results/sentiment/**/*.parquet
 
+# Part 3: Ignore SLURM logs and large model/adapter binaries, but share Task 1 JSON/CSV artefacts.
+logs/
+part3/logs/
+part3/**/*.safetensors
+part3/**/*.bin
+part3/**/*.pt
+part3/**/*.ckpt
+
 .DS_Store

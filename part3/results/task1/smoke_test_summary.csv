@@ -1,0 +1,9 @@
+model,config,status,strict_exact_%,parsed_%,invalid_%,chatty_n,think_leak_n,smoke_acc_%,avg_out_toks,rev_per_sec,est_2k_sec
+Qwen3.5-4B,P1 | 0-shot | greedy,PASS,100.0,100.0,0.0,0,0,97.5,2.0,67.6,30.0
+Qwen3.5-4B,P3 | 0-shot | greedy,PASS,100.0,100.0,0.0,0,0,97.5,2.0,64.3,31.0
+Qwen3.5-4B,P3 | 2-shot | greedy,PASS,100.0,100.0,0.0,0,0,97.5,2.0,38.3,52.0
+Qwen3.5-4B,P3 | 0-shot | T=0.7 p=0.8 k=20,PASS,100.0,100.0,0.0,0,0,97.5,2.0,85.7,23.0
+Granite-4.2-3B,P1 | 0-shot | greedy,PASS,100.0,100.0,0.0,0,0,97.5,2.0,87.1,23.0
+Granite-4.2-3B,P3 | 0-shot | greedy,PASS,100.0,100.0,0.0,0,0,95.0,2.0,81.0,25.0
+Granite-4.2-3B,P3 | 2-shot | greedy,PASS,100.0,100.0,0.0,0,0,97.5,2.0,80.5,25.0
+Granite-4.2-3B,P3 | 0-shot | IBM T=1.0 p=0.95,PASS,100.0,100.0,0.0,0,0,95.0,2.0,6.5,310.0

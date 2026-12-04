@@ -1,0 +1,67 @@
+{
+  "table": [
+    {
+      "Split": "Train (24,904)",
+      "N": 24904,
+      "% Positive": 50.08,
+      "Mean Words": 231.7,
+      "Median Words": 173.0,
+      "Q25": 126.0,
+      "Q75": 281.0,
+      "Q95": 593.0,
+      "Max Words": 2459
+    },
+    {
+      "Split": "Val (2,000)",
+      "N": 2000,
+      "% Positive": 51.3,
+      "Mean Words": 229.7,
+      "Median Words": 172.0,
+      "Q25": 123.0,
+      "Q75": 283.2,
+      "Q95": 578.2,
+      "Max Words": 2111
+    },
+    {
+      "Split": "New Test Full (22,678)",
+      "N": 22678,
+      "% Positive": 50.21,
+      "Mean Words": 226.1,
+      "Median Words": 170.0,
+      "Q25": 125.0,
+      "Q75": 273.0,
+      "Q95": 576.1,
+      "Max Words": 2235
+    },
+    {
+      "Split": "Test 4k Subsample (4,000)",
+      "N": 4000,
+      "% Positive": 50.2,
+      "Mean Words": 225.7,
+      "Median Words": 170.0,
+      "Q25": 125.0,
+      "Q75": 273.0,
+      "Q95": 570.0,
+      "Max Words": 1723
+    }
+  ],
+  "ks_tests": {
+    "val_vs_train": {
+      "stat": 0.022721490523610666,
+      "p": 0.29045750595368036
+    },
+    "val_vs_new_test": {
+      "stat": 0.02219177176117826,
+      "p": 0.32105159936953376
+    },
+    "test4k_vs_new_test": {
+      "stat": 0.011191154422788618,
+      "p": 0.7836300662894174
+    },
+    "test4k_vs_train": {
+      "stat": 0.01825907484741407,
+      "p": 0.1983394209936713
+    }
+  },
+  "plot_path": "/home/scur0096/nlp1-student/part3/results/task1/split_representativeness.png"
+}
