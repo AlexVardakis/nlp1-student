@@ -1,0 +1,179 @@
+{
+  "completed_utc": "2026-12-04T19:35:31.847346+00:00",
+  "total_wall_time_sec": 3000.8,
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "ablation_decision": {
+    "winning_run_id": "lora_2k_r16_attn_mlp_lr2e-4",
+    "r": 16,
+    "lora_alpha": 32,
+    "target_mode": "attn_mlp",
+    "learning_rate": 0.0002,
+    "val_acc_pct": 96.65,
+    "trainable_pct": 0.5023,
+    "reason": "Selected lora_2k_r16_attn_mlp_lr2e-4 (val_acc=96.65%, trainable=0.502%, adapter=100.1MB); best overall val_acc was 96.75% (tie-break <= 0.15pp favors fewer params)."
+  },
+  "scale_decision": {
+    "winner_run_id": "lora_12k_r16_attn_mlp_lr2e-4",
+    "winner_adapter_dir": "/home/scur0096/nlp1-student/part3/results/task2/adapters/winner_lora",
+    "val_acc_2k_pct": 96.65,
+    "val_acc_12k_pct": 97.55,
+    "reason": "12k scale-up (97.55%) >= 2k ablation (96.65%) on 2k val [diff +0.90pp] -> selected 12k LoRA adapter."
+  },
+  "final_test_4k": {
+    "run_id": "task2_winner_test4k_lora_12k_r16_attn_mlp_lr2e-4_0shot_greedy",
+    "eval_engine": "vllm",
+    "eval_max_seq_len": 8192,
+    "val_2k_parity_acc_pct": 97.55,
+    "val_hf_vllm_agreement_pct": 100.0,
+    "metrics": {
+      "n": 4000,
+      "correct": 3857,
+      "accuracy": 0.96425,
+      "accuracy_pct": 96.43,
+      "accuracy_se_pct": 0.294,
+      "strict_exact_pct": 100.0,
+      "parsed_pct": 100.0,
+      "invalid_count": 0,
+      "invalid_pct": 0.0,
+      "chatty_count": 0,
+      "think_leak_count": 0,
+      "pred_pos_pct": 51.27,
+      "gold_pos_pct": 50.2,
+      "confusion_matrix": {
+        "tn": 1899,
+        "fp": 93,
+        "fn": 50,
+        "tp": 1958,
+        "invalid_gold_0": 0,
+        "invalid_gold_1": 0
+      },
+      "avg_out_tokens": 2.0,
+      "max_out_tokens": 2,
+      "eval_wall_time_sec": 50.91,
+      "eval_reviews_per_sec": 78.57,
+      "by_length_quartile": {
+        "Q1_short": {
+          "n": 1017,
+          "accuracy": 0.959685,
+          "error_rate": 0.040315,
+          "invalid_count": 0
+        },
+        "Q2_med_short": {
+          "n": 984,
+          "accuracy": 0.964431,
+          "error_rate": 0.035569,
+          "invalid_count": 0
+        },
+        "Q3_med_long": {
+          "n": 1001,
+          "accuracy": 0.964036,
+          "error_rate": 0.035964,
+          "invalid_count": 0
+        },
+        "Q4_long": {
+          "n": 998,
+          "accuracy": 0.968938,
+          "error_rate": 0.031062,
+          "invalid_count": 0
+        }
+      }
+    },
+    "hyperparams": {
+      "model_id": "Qwen/Qwen3.5-4B",
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_mode": "attn_mlp",
+      "target_spec": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ],
+      "learning_rate": 0.0002,
+      "num_epochs": 1,
+      "train_size": 12000,
+      "eff_batch_size": 32,
+      "micro_batch_size": 8,
+      "train_max_seq_len": 1024,
+      "eval_max_seq_len": 8192,
+      "seed": 42,
+      "assistant_only_loss": true,
+      "loss_impl": "masked_supervised_logits_v2",
+      "max_steps_override": null,
+      "target_info": {
+        "mode": "attn_mlp",
+        "target_spec": [
+          "q_proj",
+          "k_proj",
+          "v_proj",
+          "o_proj",
+          "gate_proj",
+          "up_proj",
+          "down_proj"
+        ],
+        "matched_linear_modules": 128,
+        "per_projection_counts": {
+          "gate_proj": 32,
+          "up_proj": 32,
+          "down_proj": 32,
+          "q_proj": 8,
+          "k_proj": 8,
+          "v_proj": 8,
+          "o_proj": 8
+        }
+      }
+    },
+    "training_summary": {
+      "trainable_params": 21233664,
+      "total_params": 4226984960,
+      "trainable_pct": 0.5023,
+      "adapter_size_mb": 100.11,
+      "adapter_path": "/home/scur0096/nlp1-student/part3/results/task2/adapters/lora_12k_r16_attn_mlp_lr2e-4",
+      "total_steps": 375,
+      "train_time_sec": 2441.86,
+      "peak_vram_allocated_gb": 17.17,
+      "peak_vram_reserved_gb": 36.93,
+      "peak_vram_gb": 18.57,
+      "final_train_loss": 0.03127,
+      "final_val_loss": 0.03136
+    }
+  },
+  "mcnemar_vs_task1": {
+    "lora_vs_task1_qwen_2shot": {
+      "model_a": "Task 2 Qwen3.5-4B LoRA (0-shot)",
+      "model_b": "Task 1 Qwen3.5-4B (2-shot greedy)",
+      "n": 4000,
+      "acc_a_pct": 96.43,
+      "acc_b_pct": 95.1,
+      "diff_a_minus_b_pp": 1.33,
+      "prediction_agreement_pct": 96.8,
+      "both_correct": 3767,
+      "both_wrong": 106,
+      "a_correct_b_wrong": 90,
+      "a_wrong_b_correct": 37,
+      "mcnemar_exact_p": 3e-06,
+      "mcnemar_chi2_cc": 21.2913,
+      "mcnemar_chi2_p": 4e-06
+    },
+    "lora_vs_task1_granite_2shot": {
+      "model_a": "Task 2 Qwen3.5-4B LoRA (0-shot)",
+      "model_b": "Task 1 Granite-4.2-3B (2-shot greedy)",
+      "n": 4000,
+      "acc_a_pct": 96.43,
+      "acc_b_pct": 94.58,
+      "diff_a_minus_b_pp": 1.85,
+      "prediction_agreement_pct": 95.45,
+      "both_correct": 3730,
+      "both_wrong": 90,
+      "a_correct_b_wrong": 127,
+      "a_wrong_b_correct": 53,
+      "mcnemar_exact_p": 0.0,
+      "mcnemar_chi2_cc": 29.6056,
+      "mcnemar_chi2_p": 0.0
+    }
+  }
+}
