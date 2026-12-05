@@ -1,0 +1,26 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "reasoning": "none",
+  "temperature": 0.7,
+  "n_total": 10,
+  "pct_positive": 50.0,
+  "n_clean_no_flags": 10,
+  "flag_counts": {},
+  "length_ratio_mean": 0.992,
+  "length_ratio_p05_p50_p95": [
+    0.897,
+    0.999,
+    1.07
+  ],
+  "word_jaccard_mean": 0.291,
+  "word_jaccard_p05_p50_p95": [
+    0.207,
+    0.292,
+    0.365
+  ],
+  "tokens": {
+    "prompt": 3833,
+    "completion": 2955,
+    "reasoning": 0
+  }
+}

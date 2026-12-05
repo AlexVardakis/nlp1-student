@@ -1,0 +1,3021 @@
+{
+  "metadata": {
+    "task_tag": "ood_sst2",
+    "hf_dataset": "stanfordnlp/sst2",
+    "split": "validation",
+    "seed": 42,
+    "n_available": 872,
+    "summary": {
+      "name": "ood_sst2",
+      "n": 500,
+      "pct_positive": 50.8,
+      "mean_words": 19.5,
+      "median_words": 19.0,
+      "q25_words": 13.0,
+      "q75_words": 26.0,
+      "max_words": 47
+    }
+  },
+  "data": [
+    {
+      "id": 0,
+      "source_idx": 2,
+      "label": 1,
+      "text": "allows us to hope that nolan is poised to embark a major career as a commercial yet inventive filmmaker ."
+    },
+    {
+      "id": 1,
+      "source_idx": 9,
+      "label": 0,
+      "text": "in exactly 89 minutes , most of which passed as slowly as if i 'd been sitting naked on an igloo , formula 51 sank from quirky to jerky to utter turkey ."
+    },
+    {
+      "id": 2,
+      "source_idx": 11,
+      "label": 0,
+      "text": "it takes a strange kind of laziness to waste the talents of robert forster , anne meara , eugene levy , and reginald veljohnson all in the same movie ."
+    },
+    {
+      "id": 3,
+      "source_idx": 14,
+      "label": 0,
+      "text": "even horror fans will most likely not find what they 're seeking with trouble every day ; the movie lacks both thrills and humor ."
+    },
+    {
+      "id": 4,
+      "source_idx": 15,
+      "label": 1,
+      "text": "a gorgeous , high-spirited musical from india that exquisitely blends music , dance , song , and high drama ."
+    },
+    {
+      "id": 5,
+      "source_idx": 17,
+      "label": 1,
+      "text": "audrey tatou has a knack for picking roles that magnify her outrageous charm , and in this literate french comedy , she 's as morning-glory exuberant as she was in amélie ."
+    },
+    {
+      "id": 6,
+      "source_idx": 18,
+      "label": 0,
+      "text": "... the movie is just a plain old monster ."
+    },
+    {
+      "id": 7,
+      "source_idx": 19,
+      "label": 0,
+      "text": "in its best moments , resembles a bad high school production of grease , without benefit of song ."
+    },
+    {
+      "id": 8,
+      "source_idx": 20,
+      "label": 0,
+      "text": "pumpkin takes an admirable look at the hypocrisy of political correctness , but it does so with such an uneven tone that you never know when humor ends and tragedy begins ."
+    },
+    {
+      "id": 9,
+      "source_idx": 22,
+      "label": 0,
+      "text": "holden caulfield did it better ."
+    },
+    {
+      "id": 10,
+      "source_idx": 25,
+      "label": 0,
+      "text": "nicks , seemingly uncertain what 's going to make people laugh , runs the gamut from stale parody to raunchy sex gags to formula romantic comedy ."
+    },
+    {
+      "id": 11,
+      "source_idx": 26,
+      "label": 0,
+      "text": "the action switches between past and present , but the material link is too tenuous to anchor the emotional connections that purport to span a 125-year divide ."
+    },
+    {
+      "id": 12,
+      "source_idx": 28,
+      "label": 0,
+      "text": "it 's a cookie-cutter movie , a cut-and-paste job ."
+    },
+    {
+      "id": 13,
+      "source_idx": 29,
+      "label": 0,
+      "text": "i had to look away - this was god awful ."
+    },
+    {
+      "id": 14,
+      "source_idx": 30,
+      "label": 1,
+      "text": "thanks to scott 's charismatic roger and eisenberg 's sweet nephew , roger dodger is one of the most compelling variations on in the company of men ."
+    },
+    {
+      "id": 15,
+      "source_idx": 33,
+      "label": 0,
+      "text": "if the movie succeeds in instilling a wary sense of ` there but for the grace of god , ' it is far too self-conscious to draw you deeply into its world ."
+    },
+    {
+      "id": 16,
+      "source_idx": 34,
+      "label": 0,
+      "text": "it does n't believe in itself , it has no sense of humor ... it 's just plain bored ."
+    },
+    {
+      "id": 17,
+      "source_idx": 35,
+      "label": 0,
+      "text": "a sequence of ridiculous shoot - 'em - up scenes ."
+    },
+    {
+      "id": 18,
+      "source_idx": 36,
+      "label": 1,
+      "text": "the weight of the piece , the unerring professionalism of the chilly production , and the fascination embedded in the lurid topic prove recommendation enough ."
+    },
+    {
+      "id": 19,
+      "source_idx": 38,
+      "label": 1,
+      "text": "as surreal as a dream and as detailed as a photograph , as visually dexterous as it is at times imaginatively overwhelming ."
+    },
+    {
+      "id": 20,
+      "source_idx": 39,
+      "label": 1,
+      "text": "escaping the studio , piccoli is warmly affecting and so is this adroitly minimalist movie ."
+    },
+    {
+      "id": 21,
+      "source_idx": 40,
+      "label": 1,
+      "text": "there 's ... tremendous energy from the cast , a sense of playfulness and excitement that seems appropriate ."
+    },
+    {
+      "id": 22,
+      "source_idx": 44,
+      "label": 0,
+      "text": "the title not only describes its main characters , but the lazy people behind the camera as well ."
+    },
+    {
+      "id": 23,
+      "source_idx": 45,
+      "label": 0,
+      "text": "it offers little beyond the momentary joys of pretty and weightless intellectual entertainment ."
+    },
+    {
+      "id": 24,
+      "source_idx": 46,
+      "label": 0,
+      "text": "a synthesis of cliches and absurdities that seems positively decadent in its cinematic flash and emptiness ."
+    },
+    {
+      "id": 25,
+      "source_idx": 54,
+      "label": 0,
+      "text": "so devoid of any kind of intelligible story that it makes films like xxx and collateral damage seem like thoughtful treatises"
+    },
+    {
+      "id": 26,
+      "source_idx": 55,
+      "label": 1,
+      "text": "a tender , heartfelt family drama ."
+    },
+    {
+      "id": 27,
+      "source_idx": 59,
+      "label": 0,
+      "text": "it 's just disappointingly superficial -- a movie that has all the elements necessary to be a fascinating , involving character study , but never does more than scratch the surface ."
+    },
+    {
+      "id": 28,
+      "source_idx": 60,
+      "label": 1,
+      "text": "this is a story of two misfits who do n't stand a chance alone , but together they are magnificent ."
+    },
+    {
+      "id": 29,
+      "source_idx": 62,
+      "label": 1,
+      "text": "the primitive force of this film seems to bubble up from the vast collective memory of the combatants ."
+    },
+    {
+      "id": 30,
+      "source_idx": 63,
+      "label": 1,
+      "text": "on this tricky topic , tadpole is very much a step in the right direction , with its blend of frankness , civility and compassion ."
+    },
+    {
+      "id": 31,
+      "source_idx": 64,
+      "label": 0,
+      "text": "the script kicks in , and mr. hartley 's distended pace and foot-dragging rhythms follow ."
+    },
+    {
+      "id": 32,
+      "source_idx": 65,
+      "label": 0,
+      "text": "you wonder why enough was n't just a music video rather than a full-length movie ."
+    },
+    {
+      "id": 33,
+      "source_idx": 67,
+      "label": 1,
+      "text": "a fast , funny , highly enjoyable movie ."
+    },
+    {
+      "id": 34,
+      "source_idx": 71,
+      "label": 1,
+      "text": "exquisitely nuanced in mood tics and dialogue , this chamber drama is superbly acted by the deeply appealing veteran bouquet and the chilling but quite human berling ."
+    },
+    {
+      "id": 35,
+      "source_idx": 72,
+      "label": 1,
+      "text": "uses high comedy to evoke surprising poignance ."
+    },
+    {
+      "id": 36,
+      "source_idx": 73,
+      "label": 1,
+      "text": "one of creepiest , scariest movies to come along in a long , long time , easily rivaling blair witch or the others ."
+    },
+    {
+      "id": 37,
+      "source_idx": 74,
+      "label": 0,
+      "text": "a string of rehashed sight gags based in insipid vulgarity ."
+    },
+    {
+      "id": 38,
+      "source_idx": 77,
+      "label": 1,
+      "text": "the son 's room is a triumph of gentility that earns its moments of pathos ."
+    },
+    {
+      "id": 39,
+      "source_idx": 78,
+      "label": 1,
+      "text": "there is nothing outstanding about this film , but it is good enough and will likely be appreciated most by sailors and folks who know their way around a submarine ."
+    },
+    {
+      "id": 40,
+      "source_idx": 79,
+      "label": 0,
+      "text": "this is a train wreck of an action film -- a stupefying attempt by the filmmakers to force-feed james bond into the mindless xxx mold and throw 40 years of cinematic history down the toilet in favor of bright flashes and loud bangs ."
+    },
+    {
+      "id": 41,
+      "source_idx": 81,
+      "label": 0,
+      "text": "green might want to hang onto that ski mask , as robbery may be the only way to pay for his next project ."
+    },
+    {
+      "id": 42,
+      "source_idx": 82,
+      "label": 0,
+      "text": "it 's one pussy-ass world when even killer-thrillers revolve around group therapy sessions ."
+    },
+    {
+      "id": 43,
+      "source_idx": 85,
+      "label": 1,
+      "text": "the movie achieves as great an impact by keeping these thoughts hidden as ... ( quills ) did by showing them ."
+    },
+    {
+      "id": 44,
+      "source_idx": 86,
+      "label": 0,
+      "text": "the film flat lines when it should peak and is more missed opportunity and trifle than dark , decadent truffle ."
+    },
+    {
+      "id": 45,
+      "source_idx": 87,
+      "label": 1,
+      "text": "jaglom ... put ( s ) the audience in the privileged position of eavesdropping on his characters"
+    },
+    {
+      "id": 46,
+      "source_idx": 90,
+      "label": 1,
+      "text": "it 's a scattershot affair , but when it hits its mark it 's brilliant ."
+    },
+    {
+      "id": 47,
+      "source_idx": 95,
+      "label": 0,
+      "text": "this riveting world war ii moral suspense story deals with the shadow side of american culture : racial prejudice in its ugly and diverse forms ."
+    },
+    {
+      "id": 48,
+      "source_idx": 96,
+      "label": 0,
+      "text": "it 's difficult to imagine the process that produced such a script , but here 's guessing that spray cheese and underarm noises played a crucial role ."
+    },
+    {
+      "id": 49,
+      "source_idx": 97,
+      "label": 1,
+      "text": "no sophomore slump for director sam mendes , who segues from oscar winner to oscar-winning potential with a smooth sleight of hand ."
+    },
+    {
+      "id": 50,
+      "source_idx": 98,
+      "label": 0,
+      "text": "on the whole , the movie lacks wit , feeling and believability to compensate for its incessant coarseness and banality ."
+    },
+    {
+      "id": 51,
+      "source_idx": 101,
+      "label": 0,
+      "text": "his last movie was poetically romantic and full of indelible images , but his latest has nothing going for it ."
+    },
+    {
+      "id": 52,
+      "source_idx": 102,
+      "label": 1,
+      "text": "does paint some memorable images ... , but makhmalbaf keeps her distance from the characters"
+    },
+    {
+      "id": 53,
+      "source_idx": 104,
+      "label": 1,
+      "text": "it 's one of those baseball pictures where the hero is stoic , the wife is patient , the kids are as cute as all get-out and the odds against success are long enough to intimidate , but short enough to make a dream seem possible ."
+    },
+    {
+      "id": 54,
+      "source_idx": 109,
+      "label": 1,
+      "text": "it 's great escapist fun that recreates a place and time that will never happen again ."
+    },
+    {
+      "id": 55,
+      "source_idx": 110,
+      "label": 0,
+      "text": "scores no points for originality , wit , or intelligence ."
+    },
+    {
+      "id": 56,
+      "source_idx": 111,
+      "label": 0,
+      "text": "there is n't nearly enough fun here , despite the presence of some appealing ingredients ."
+    },
+    {
+      "id": 57,
+      "source_idx": 112,
+      "label": 1,
+      "text": "hilariously inept and ridiculous ."
+    },
+    {
+      "id": 58,
+      "source_idx": 113,
+      "label": 0,
+      "text": "this movie is maddening ."
+    },
+    {
+      "id": 59,
+      "source_idx": 114,
+      "label": 1,
+      "text": "it haunts you , you ca n't forget it , you admire its conception and are able to resolve some of the confusions you had while watching it ."
+    },
+    {
+      "id": 60,
+      "source_idx": 117,
+      "label": 1,
+      "text": "moody , heartbreaking , and filmed in a natural , unforced style that makes its characters seem entirely convincing even when its script is not ."
+    },
+    {
+      "id": 61,
+      "source_idx": 118,
+      "label": 0,
+      "text": "every nanosecond of the the new guy reminds you that you could be doing something else far more pleasurable ."
+    },
+    {
+      "id": 62,
+      "source_idx": 120,
+      "label": 1,
+      "text": "warm water under a red bridge is a quirky and poignant japanese film that explores the fascinating connections between women , water , nature , and sexuality ."
+    },
+    {
+      "id": 63,
+      "source_idx": 122,
+      "label": 1,
+      "text": "old-form moviemaking at its best ."
+    },
+    {
+      "id": 64,
+      "source_idx": 123,
+      "label": 1,
+      "text": "turns potentially forgettable formula into something strangely diverting ."
+    },
+    {
+      "id": 65,
+      "source_idx": 127,
+      "label": 0,
+      "text": "in the end , we are left with something like two ships passing in the night rather than any insights into gay love , chinese society or the price one pays for being dishonest ."
+    },
+    {
+      "id": 66,
+      "source_idx": 131,
+      "label": 0,
+      "text": "in execution , this clever idea is far less funny than the original , killers from space ."
+    },
+    {
+      "id": 67,
+      "source_idx": 132,
+      "label": 1,
+      "text": "scooby dooby doo / and shaggy too / you both look and sound great ."
+    },
+    {
+      "id": 68,
+      "source_idx": 133,
+      "label": 0,
+      "text": "the tale of tok ( andy lau ) , a sleek sociopath on the trail of o ( takashi sorimachi ) , the most legendary of asian hitmen , is too scattershot to take hold ."
+    },
+    {
+      "id": 69,
+      "source_idx": 135,
+      "label": 0,
+      "text": "pumpkin means to be an outrageous dark satire on fraternity life , but its ambitions far exceed the abilities of writer adam larson broder and his co-director , tony r. abrams , in their feature debut ."
+    },
+    {
+      "id": 70,
+      "source_idx": 136,
+      "label": 0,
+      "text": "looks and feels like a project better suited for the small screen ."
+    },
+    {
+      "id": 71,
+      "source_idx": 137,
+      "label": 0,
+      "text": "forced , familiar and thoroughly condescending ."
+    },
+    {
+      "id": 72,
+      "source_idx": 140,
+      "label": 0,
+      "text": "sacrifices the value of its wealth of archival foot-age with its less-than-objective stance ."
+    },
+    {
+      "id": 73,
+      "source_idx": 141,
+      "label": 0,
+      "text": "the character of zigzag is not sufficiently developed to support a film constructed around him ."
+    },
+    {
+      "id": 74,
+      "source_idx": 142,
+      "label": 1,
+      "text": "what better message than ` love thyself ' could young women of any size receive ?"
+    },
+    {
+      "id": 75,
+      "source_idx": 143,
+      "label": 1,
+      "text": "a solid film ... but more conscientious than it is truly stirring ."
+    },
+    {
+      "id": 76,
+      "source_idx": 146,
+      "label": 1,
+      "text": "about a manga-like heroine who fights back at her abusers , it 's energetic and satisfying if not deep and psychological ."
+    },
+    {
+      "id": 77,
+      "source_idx": 149,
+      "label": 1,
+      "text": "the volatile dynamics of female friendship is the subject of this unhurried , low-key film that is so off-hollywood that it seems positively french in its rhythms and resonance ."
+    },
+    {
+      "id": 78,
+      "source_idx": 150,
+      "label": 1,
+      "text": "overall very good for what it 's trying to do ."
+    },
+    {
+      "id": 79,
+      "source_idx": 151,
+      "label": 1,
+      "text": "a big , gorgeous , sprawling swashbuckler that delivers its diversions in grand , uncomplicated fashion ."
+    },
+    {
+      "id": 80,
+      "source_idx": 152,
+      "label": 1,
+      "text": "a difficult , absorbing film that manages to convey more substance despite its repetitions and inconsistencies than do most films than are far more pointed and clear ."
+    },
+    {
+      "id": 81,
+      "source_idx": 153,
+      "label": 0,
+      "text": "the heavy-handed film is almost laughable as a consequence ."
+    },
+    {
+      "id": 82,
+      "source_idx": 154,
+      "label": 1,
+      "text": "a solid examination of the male midlife crisis ."
+    },
+    {
+      "id": 83,
+      "source_idx": 155,
+      "label": 0,
+      "text": "a nightmare date with a half-formed wit done a great disservice by a lack of critical distance and a sad trust in liberal arts college bumper sticker platitudes ."
+    },
+    {
+      "id": 84,
+      "source_idx": 156,
+      "label": 1,
+      "text": "manages to transcend the sex , drugs and show-tunes plot into something far richer ."
+    },
+    {
+      "id": 85,
+      "source_idx": 158,
+      "label": 0,
+      "text": "by getting myself wrapped up in the visuals and eccentricities of many of the characters , i found myself confused when it came time to get to the heart of the movie ."
+    },
+    {
+      "id": 86,
+      "source_idx": 159,
+      "label": 1,
+      "text": "like leon , it 's frustrating and still oddly likable ."
+    },
+    {
+      "id": 87,
+      "source_idx": 160,
+      "label": 0,
+      "text": "uncommonly stylish but equally silly ... the picture fails to generate much suspense , nor does it ask searching enough questions to justify its pretensions ."
+    },
+    {
+      "id": 88,
+      "source_idx": 161,
+      "label": 0,
+      "text": "not exactly the bees knees"
+    },
+    {
+      "id": 89,
+      "source_idx": 162,
+      "label": 0,
+      "text": "there seems to be no clear path as to where the story 's going , or how long it 's going to take to get there ."
+    },
+    {
+      "id": 90,
+      "source_idx": 163,
+      "label": 0,
+      "text": "slapstick buffoonery can tickle many a preschooler 's fancy , but when it costs a family of four about $ 40 to see a film in theaters , why spend money on a dog like this when you can rent a pedigree instead ?"
+    },
+    {
+      "id": 91,
+      "source_idx": 164,
+      "label": 1,
+      "text": "a woman 's pic directed with resonance by ilya chaiken ."
+    },
+    {
+      "id": 92,
+      "source_idx": 166,
+      "label": 0,
+      "text": "characters still need to function according to some set of believable and comprehensible impulses , no matter how many drugs they do or how much artistic license avary employs ."
+    },
+    {
+      "id": 93,
+      "source_idx": 168,
+      "label": 1,
+      "text": "manages to be sweet and wickedly satisfying at the same time ."
+    },
+    {
+      "id": 94,
+      "source_idx": 172,
+      "label": 1,
+      "text": "it seems like i have been waiting my whole life for this movie and now i ca n't wait for the sequel ."
+    },
+    {
+      "id": 95,
+      "source_idx": 176,
+      "label": 0,
+      "text": "delivers the same old same old , tarted up with latin flava and turned out by hollywood playas ."
+    },
+    {
+      "id": 96,
+      "source_idx": 177,
+      "label": 0,
+      "text": "does n't offer much besides glib soullessness , raunchy language and a series of brutal set pieces ... that raise the bar on stylized screen violence ."
+    },
+    {
+      "id": 97,
+      "source_idx": 179,
+      "label": 1,
+      "text": "the film 's performances are thrilling ."
+    },
+    {
+      "id": 98,
+      "source_idx": 180,
+      "label": 0,
+      "text": "unfortunately , it 's not silly fun unless you enjoy really bad movies ."
+    },
+    {
+      "id": 99,
+      "source_idx": 181,
+      "label": 0,
+      "text": "it 's a bad thing when a movie has about as much substance as its end credits blooper reel ."
+    },
+    {
+      "id": 100,
+      "source_idx": 182,
+      "label": 0,
+      "text": "i sympathize with the plight of these families , but the movie does n't do a very good job conveying the issue at hand ."
+    },
+    {
+      "id": 101,
+      "source_idx": 184,
+      "label": 0,
+      "text": "though perry and hurley make inspiring efforts to breathe life into the disjointed , haphazard script by jay scherick and david ronn , neither the actors nor director reginald hudlin can make it more than fitfully entertaining ."
+    },
+    {
+      "id": 102,
+      "source_idx": 185,
+      "label": 1,
+      "text": "a must-see for the david mamet enthusiast and for anyone who appreciates intelligent , stylish moviemaking ."
+    },
+    {
+      "id": 103,
+      "source_idx": 186,
+      "label": 1,
+      "text": "pacino is brilliant as the sleep-deprived dormer , his increasing weariness as much existential as it is physical ."
+    },
+    {
+      "id": 104,
+      "source_idx": 187,
+      "label": 1,
+      "text": "` de niro ... is a veritable source of sincere passion that this hollywood contrivance orbits around . '"
+    },
+    {
+      "id": 105,
+      "source_idx": 188,
+      "label": 0,
+      "text": "a misogynistic piece of filth that attempts to pass itself off as hip , young adult entertainment ."
+    },
+    {
+      "id": 106,
+      "source_idx": 190,
+      "label": 0,
+      "text": "try as i may , i ca n't think of a single good reason to see this movie , even though everyone in my group extemporaneously shouted , ` thank you ! '"
+    },
+    {
+      "id": 107,
+      "source_idx": 191,
+      "label": 1,
+      "text": "the movie is beautiful to behold and engages one in a sense of epic struggle -- inner and outer -- that 's all too rare in hollywood 's hastier productions ."
+    },
+    {
+      "id": 108,
+      "source_idx": 193,
+      "label": 1,
+      "text": "morton uses her face and her body language to bring us morvern 's soul , even though the character is almost completely deadpan ."
+    },
+    {
+      "id": 109,
+      "source_idx": 194,
+      "label": 1,
+      "text": "instead of a hyperbolic beat-charged urban western , it 's an unpretentious , sociologically pointed slice of life ."
+    },
+    {
+      "id": 110,
+      "source_idx": 195,
+      "label": 1,
+      "text": "my thoughts were focused on the characters ."
+    },
+    {
+      "id": 111,
+      "source_idx": 196,
+      "label": 1,
+      "text": "so , too , is this comedy about mild culture clashing in today 's new delhi ."
+    },
+    {
+      "id": 112,
+      "source_idx": 197,
+      "label": 0,
+      "text": "for starters , the story is just too slim ."
+    },
+    {
+      "id": 113,
+      "source_idx": 200,
+      "label": 1,
+      "text": "the format gets used best ... to capture the dizzying heights achieved by motocross and bmx riders , whose balletic hotdogging occasionally ends in bone-crushing screwups ."
+    },
+    {
+      "id": 114,
+      "source_idx": 203,
+      "label": 0,
+      "text": "bad ."
+    },
+    {
+      "id": 115,
+      "source_idx": 204,
+      "label": 1,
+      "text": "that dogged good will of the parents and ` vain ' jia 's defoliation of ego , make the film touching despite some doldrums ."
+    },
+    {
+      "id": 116,
+      "source_idx": 206,
+      "label": 1,
+      "text": "an artful , intelligent film that stays within the confines of a well-established genre ."
+    },
+    {
+      "id": 117,
+      "source_idx": 207,
+      "label": 1,
+      "text": "smart , provocative and blisteringly funny ."
+    },
+    {
+      "id": 118,
+      "source_idx": 209,
+      "label": 0,
+      "text": "this is not the undisputed worst boxing movie ever , but it 's certainly not a champion - the big loser is the audience ."
+    },
+    {
+      "id": 119,
+      "source_idx": 210,
+      "label": 1,
+      "text": "not only is undercover brother as funny , if not more so , than both austin powers films , but it 's also one of the smarter , savvier spoofs to come along in some time ."
+    },
+    {
+      "id": 120,
+      "source_idx": 213,
+      "label": 0,
+      "text": "this time mr. burns is trying something in the martin scorsese street-realist mode , but his self-regarding sentimentality trips him up again ."
+    },
+    {
+      "id": 121,
+      "source_idx": 216,
+      "label": 1,
+      "text": "the movie understands like few others how the depth and breadth of emotional intimacy give the physical act all of its meaning and most of its pleasure ."
+    },
+    {
+      "id": 122,
+      "source_idx": 218,
+      "label": 0,
+      "text": "all that 's missing is the spontaneity , originality and delight ."
+    },
+    {
+      "id": 123,
+      "source_idx": 222,
+      "label": 1,
+      "text": "a psychological thriller with a genuinely spooky premise and an above-average cast , actor bill paxton 's directing debut is a creepy slice of gothic rural americana ."
+    },
+    {
+      "id": 124,
+      "source_idx": 225,
+      "label": 1,
+      "text": "far more imaginative and ambitious than the trivial , cash-in features nickelodeon has made from its other animated tv series ."
+    },
+    {
+      "id": 125,
+      "source_idx": 228,
+      "label": 1,
+      "text": "it provides an honest look at a community striving to anchor itself in new grounds ."
+    },
+    {
+      "id": 126,
+      "source_idx": 230,
+      "label": 1,
+      "text": "reign of fire looks as if it was made without much thought -- and is best watched that way ."
+    },
+    {
+      "id": 127,
+      "source_idx": 231,
+      "label": 1,
+      "text": "martin and barbara are complex characters -- sometimes tender , sometimes angry -- and the delicate performances by sven wollter and viveka seldahl make their hopes and frustrations vivid ."
+    },
+    {
+      "id": 128,
+      "source_idx": 233,
+      "label": 0,
+      "text": "i 'd have to say the star and director are the big problems here ."
+    },
+    {
+      "id": 129,
+      "source_idx": 237,
+      "label": 0,
+      "text": "a by-the-numbers effort that wo n't do much to enhance the franchise ."
+    },
+    {
+      "id": 130,
+      "source_idx": 239,
+      "label": 1,
+      "text": "brilliantly explores the conflict between following one 's heart and following the demands of tradition ."
+    },
+    {
+      "id": 131,
+      "source_idx": 240,
+      "label": 1,
+      "text": "despite the 2-d animation , the wild thornberrys movie makes for a surprisingly cinematic experience ."
+    },
+    {
+      "id": 132,
+      "source_idx": 241,
+      "label": 0,
+      "text": "it appears that something has been lost in the translation to the screen ."
+    },
+    {
+      "id": 133,
+      "source_idx": 242,
+      "label": 0,
+      "text": "it all feels like a monty python sketch gone horribly wrong ."
+    },
+    {
+      "id": 134,
+      "source_idx": 243,
+      "label": 1,
+      "text": "the film tunes into a grief that could lead a man across centuries ."
+    },
+    {
+      "id": 135,
+      "source_idx": 249,
+      "label": 1,
+      "text": "huston nails both the glad-handing and the choking sense of hollow despair ."
+    },
+    {
+      "id": 136,
+      "source_idx": 250,
+      "label": 1,
+      "text": "one of the more intelligent children 's movies to hit theaters this year ."
+    },
+    {
+      "id": 137,
+      "source_idx": 251,
+      "label": 0,
+      "text": "the film tries too hard to be funny and tries too hard to be hip ."
+    },
+    {
+      "id": 138,
+      "source_idx": 252,
+      "label": 1,
+      "text": "blanchett 's performance confirms her power once again ."
+    },
+    {
+      "id": 139,
+      "source_idx": 253,
+      "label": 0,
+      "text": "if you believe any of this , i can make you a real deal on leftover enron stock that will double in value a week from friday ."
+    },
+    {
+      "id": 140,
+      "source_idx": 256,
+      "label": 0,
+      "text": "rarely has so much money delivered so little entertainment ."
+    },
+    {
+      "id": 141,
+      "source_idx": 257,
+      "label": 0,
+      "text": "taylor appears to have blown his entire budget on soundtrack rights and had nothing left over for jokes ."
+    },
+    {
+      "id": 142,
+      "source_idx": 258,
+      "label": 0,
+      "text": "`` the time machine '' is a movie that has no interest in itself ."
+    },
+    {
+      "id": 143,
+      "source_idx": 259,
+      "label": 1,
+      "text": "a rarity among recent iranian films : it 's a comedy full of gentle humor that chides the absurdity of its protagonist 's plight ."
+    },
+    {
+      "id": 144,
+      "source_idx": 260,
+      "label": 0,
+      "text": "/ but daphne , you 're too buff / fred thinks he 's tough / and velma - wow , you 've lost weight !"
+    },
+    {
+      "id": 145,
+      "source_idx": 264,
+      "label": 0,
+      "text": "it ca n't decide if it wants to be a mystery/thriller , a romance or a comedy ."
+    },
+    {
+      "id": 146,
+      "source_idx": 267,
+      "label": 0,
+      "text": "it 's played in the most straight-faced fashion , with little humor to lighten things up ."
+    },
+    {
+      "id": 147,
+      "source_idx": 270,
+      "label": 1,
+      "text": "dense with characters and contains some thrilling moments ."
+    },
+    {
+      "id": 148,
+      "source_idx": 271,
+      "label": 1,
+      "text": "as unseemly as its title suggests ."
+    },
+    {
+      "id": 149,
+      "source_idx": 272,
+      "label": 0,
+      "text": "it 's like watching a nightmare made flesh ."
+    },
+    {
+      "id": 150,
+      "source_idx": 273,
+      "label": 1,
+      "text": "minority report is exactly what the title indicates , a report ."
+    },
+    {
+      "id": 151,
+      "source_idx": 274,
+      "label": 0,
+      "text": "it 's hard to like a film about a guy who is utterly unlikeable , and shiner , starring michael caine as an aging british boxing promoter desperate for a taste of fame and fortune , is certainly that ."
+    },
+    {
+      "id": 152,
+      "source_idx": 275,
+      "label": 1,
+      "text": "an entertaining , colorful , action-filled crime story with an intimate heart ."
+    },
+    {
+      "id": 153,
+      "source_idx": 276,
+      "label": 1,
+      "text": "for this reason and this reason only -- the power of its own steadfast , hoity-toity convictions -- chelsea walls deserves a medal ."
+    },
+    {
+      "id": 154,
+      "source_idx": 278,
+      "label": 0,
+      "text": "basically a static series of semi-improvised ( and semi-coherent ) raps between the stars ."
+    },
+    {
+      "id": 155,
+      "source_idx": 279,
+      "label": 1,
+      "text": "... with `` the bourne identity '' we return to the more traditional action genre ."
+    },
+    {
+      "id": 156,
+      "source_idx": 281,
+      "label": 0,
+      "text": "chokes on its own depiction of upper-crust decorum ."
+    },
+    {
+      "id": 157,
+      "source_idx": 284,
+      "label": 0,
+      "text": "directed in a paint-by-numbers manner ."
+    },
+    {
+      "id": 158,
+      "source_idx": 285,
+      "label": 0,
+      "text": "k-19 exploits our substantial collective fear of nuclear holocaust to generate cheap hollywood tension ."
+    },
+    {
+      "id": 159,
+      "source_idx": 288,
+      "label": 1,
+      "text": "the quality of the art combined with the humor and intelligence of the script allow the filmmakers to present the biblical message of forgiveness without it ever becoming preachy or syrupy ."
+    },
+    {
+      "id": 160,
+      "source_idx": 289,
+      "label": 1,
+      "text": "cool ?"
+    },
+    {
+      "id": 161,
+      "source_idx": 290,
+      "label": 1,
+      "text": "deliriously funny , fast and loose , accessible to the uninitiated , and full of surprises"
+    },
+    {
+      "id": 162,
+      "source_idx": 292,
+      "label": 0,
+      "text": "the story and the friendship proceeds in such a way that you 're watching a soap opera rather than a chronicle of the ups and downs that accompany lifelong friendships ."
+    },
+    {
+      "id": 163,
+      "source_idx": 293,
+      "label": 1,
+      "text": "at a time when half the so-called real movies are little more than live-action cartoons , it 's refreshing to see a cartoon that knows what it is , and knows the form 's history ."
+    },
+    {
+      "id": 164,
+      "source_idx": 295,
+      "label": 1,
+      "text": "jones ... does offer a brutal form of charisma ."
+    },
+    {
+      "id": 165,
+      "source_idx": 296,
+      "label": 0,
+      "text": "its well of thorn and vinegar ( and simple humanity ) has long been plundered by similar works featuring the insight and punch this picture so conspicuously lacks ."
+    },
+    {
+      "id": 166,
+      "source_idx": 297,
+      "label": 1,
+      "text": "travels a fascinating arc from hope and euphoria to reality and disillusionment ."
+    },
+    {
+      "id": 167,
+      "source_idx": 298,
+      "label": 0,
+      "text": "serving sara does n't serve up a whole lot of laughs ."
+    },
+    {
+      "id": 168,
+      "source_idx": 299,
+      "label": 1,
+      "text": "the sort of film that makes me miss hitchcock , but also feel optimistic that there 's hope for popular cinema yet ."
+    },
+    {
+      "id": 169,
+      "source_idx": 302,
+      "label": 1,
+      "text": "the wild thornberrys movie is a jolly surprise ."
+    },
+    {
+      "id": 170,
+      "source_idx": 305,
+      "label": 0,
+      "text": "what was once original has been co-opted so frequently that it now seems pedestrian ."
+    },
+    {
+      "id": 171,
+      "source_idx": 307,
+      "label": 1,
+      "text": "macdowell , whose wifty southern charm has anchored lighter affairs ... brings an absolutely riveting conviction to her role ."
+    },
+    {
+      "id": 172,
+      "source_idx": 308,
+      "label": 1,
+      "text": "an intriguing cinematic omnibus and round-robin that occasionally is more interesting in concept than in execution ."
+    },
+    {
+      "id": 173,
+      "source_idx": 310,
+      "label": 1,
+      "text": "if you can stomach the rough content , it 's worth checking out for the performances alone ."
+    },
+    {
+      "id": 174,
+      "source_idx": 311,
+      "label": 1,
+      "text": "a warm , funny , engaging film ."
+    },
+    {
+      "id": 175,
+      "source_idx": 313,
+      "label": 1,
+      "text": "the best film about baseball to hit theaters since field of dreams ."
+    },
+    {
+      "id": 176,
+      "source_idx": 314,
+      "label": 1,
+      "text": "it is great summer fun to watch arnold and his buddy gerald bounce off a quirky cast of characters ."
+    },
+    {
+      "id": 177,
+      "source_idx": 315,
+      "label": 0,
+      "text": "complete lack of originality , cleverness or even visible effort"
+    },
+    {
+      "id": 178,
+      "source_idx": 316,
+      "label": 1,
+      "text": "awesome creatures , breathtaking scenery , and epic battle scenes add up to another ` spectacular spectacle . '"
+    },
+    {
+      "id": 179,
+      "source_idx": 317,
+      "label": 1,
+      "text": "all-in-all , the film is an enjoyable and frankly told tale of a people who live among us , but not necessarily with us ."
+    },
+    {
+      "id": 180,
+      "source_idx": 318,
+      "label": 0,
+      "text": "hit and miss as far as the comedy goes and a big ole ' miss in the way of story ."
+    },
+    {
+      "id": 181,
+      "source_idx": 319,
+      "label": 0,
+      "text": "too much of it feels unfocused and underdeveloped ."
+    },
+    {
+      "id": 182,
+      "source_idx": 322,
+      "label": 0,
+      "text": "that 's pure pr hype ."
+    },
+    {
+      "id": 183,
+      "source_idx": 323,
+      "label": 1,
+      "text": "a painfully funny ode to bad behavior ."
+    },
+    {
+      "id": 184,
+      "source_idx": 325,
+      "label": 1,
+      "text": "liotta put on 30 pounds for the role , and has completely transformed himself from his smooth , goodfellas image ."
+    },
+    {
+      "id": 185,
+      "source_idx": 327,
+      "label": 1,
+      "text": "it proves quite compelling as an intense , brooding character study ."
+    },
+    {
+      "id": 186,
+      "source_idx": 329,
+      "label": 0,
+      "text": "utterly lacking in charm , wit and invention , roberto benigni 's pinocchio is an astonishingly bad film ."
+    },
+    {
+      "id": 187,
+      "source_idx": 331,
+      "label": 1,
+      "text": "the chateau cleverly probes the cross-cultural differences between gauls and yanks ."
+    },
+    {
+      "id": 188,
+      "source_idx": 332,
+      "label": 1,
+      "text": "broomfield turns his distinctive ` blundering ' style into something that could really help clear up the case ."
+    },
+    {
+      "id": 189,
+      "source_idx": 338,
+      "label": 0,
+      "text": "it 's of the quality of a lesser harrison ford movie - six days , seven nights , maybe , or that dreadful sabrina remake ."
+    },
+    {
+      "id": 190,
+      "source_idx": 339,
+      "label": 1,
+      "text": "if you enjoy more thoughtful comedies with interesting conflicted characters ; this one is for you ."
+    },
+    {
+      "id": 191,
+      "source_idx": 342,
+      "label": 0,
+      "text": "in an effort , i suspect , not to offend by appearing either too serious or too lighthearted , it offends by just being wishy-washy ."
+    },
+    {
+      "id": 192,
+      "source_idx": 343,
+      "label": 0,
+      "text": "no way i can believe this load of junk ."
+    },
+    {
+      "id": 193,
+      "source_idx": 344,
+      "label": 1,
+      "text": "there is a fabric of complex ideas here , and feelings that profoundly deepen them ."
+    },
+    {
+      "id": 194,
+      "source_idx": 345,
+      "label": 1,
+      "text": "this tenth feature is a big deal , indeed -- at least the third-best , and maybe even a notch above the previous runner-up , nicholas meyer 's star trek vi : the undiscovered country ."
+    },
+    {
+      "id": 195,
+      "source_idx": 346,
+      "label": 0,
+      "text": "not only unfunny , but downright repellent ."
+    },
+    {
+      "id": 196,
+      "source_idx": 349,
+      "label": 0,
+      "text": "... turns so unforgivably trite in its last 10 minutes that anyone without a fortified sweet tooth will likely go into sugar shock ."
+    },
+    {
+      "id": 197,
+      "source_idx": 350,
+      "label": 0,
+      "text": "his comedy premises are often hackneyed or just plain crude , calculated to provoke shocked laughter , without following up on a deeper level ."
+    },
+    {
+      "id": 198,
+      "source_idx": 351,
+      "label": 1,
+      "text": "( næs ) directed the stage version of elling , and gets fine performances from his two leads who originated the characters on stage ."
+    },
+    {
+      "id": 199,
+      "source_idx": 353,
+      "label": 1,
+      "text": "for movie lovers as well as opera lovers , tosca is a real treat ."
+    },
+    {
+      "id": 200,
+      "source_idx": 356,
+      "label": 0,
+      "text": "jason x is positively anti-darwinian : nine sequels and 400 years later , the teens are none the wiser and jason still kills on auto-pilot ."
+    },
+    {
+      "id": 201,
+      "source_idx": 357,
+      "label": 0,
+      "text": "stealing harvard aspires to comedic grand larceny but stands convicted of nothing more than petty theft of your time ."
+    },
+    {
+      "id": 202,
+      "source_idx": 358,
+      "label": 1,
+      "text": "( d ) oes n't bother being as cloying or preachy as equivalent evangelical christian movies -- maybe the filmmakers know that the likely audience will already be among the faithful ."
+    },
+    {
+      "id": 203,
+      "source_idx": 361,
+      "label": 0,
+      "text": "a very long movie , dull in stretches , with entirely too much focus on meal preparation and igloo construction ."
+    },
+    {
+      "id": 204,
+      "source_idx": 362,
+      "label": 1,
+      "text": "as a first-time director , paxton has tapped something in himself as an actor that provides frailty with its dark soul ."
+    },
+    {
+      "id": 205,
+      "source_idx": 363,
+      "label": 0,
+      "text": "it 's a grab bag of genres that do n't add up to a whole lot of sense ."
+    },
+    {
+      "id": 206,
+      "source_idx": 365,
+      "label": 0,
+      "text": "portentous and pretentious , the weight of water is appropriately titled , given the heavy-handedness of it drama ."
+    },
+    {
+      "id": 207,
+      "source_idx": 368,
+      "label": 0,
+      "text": "the humor is forced and heavy-handed , and occasionally simply unpleasant ."
+    },
+    {
+      "id": 208,
+      "source_idx": 369,
+      "label": 1,
+      "text": "without ever becoming didactic , director carlos carrera expertly weaves this novelistic story of entangled interrelationships and complex morality ."
+    },
+    {
+      "id": 209,
+      "source_idx": 370,
+      "label": 0,
+      "text": "partway through watching this saccharine , easter-egg-colored concoction , you realize that it is made up of three episodes of a rejected tv show ."
+    },
+    {
+      "id": 210,
+      "source_idx": 373,
+      "label": 0,
+      "text": "not since freddy got fingered has a major release been so painful to sit through ."
+    },
+    {
+      "id": 211,
+      "source_idx": 374,
+      "label": 0,
+      "text": "the movie is what happens when you blow up small potatoes to 10 times their natural size , and it ai n't pretty ."
+    },
+    {
+      "id": 212,
+      "source_idx": 375,
+      "label": 1,
+      "text": "we have n't seen such hilarity since say it is n't so !"
+    },
+    {
+      "id": 213,
+      "source_idx": 376,
+      "label": 0,
+      "text": "to call the other side of heaven `` appalling '' would be to underestimate just how dangerous entertainments like it can be ."
+    },
+    {
+      "id": 214,
+      "source_idx": 377,
+      "label": 0,
+      "text": "nothing is sacred in this gut-buster ."
+    },
+    {
+      "id": 215,
+      "source_idx": 381,
+      "label": 1,
+      "text": "with tightly organized efficiency , numerous flashbacks and a constant edge of tension , miller 's film is one of 2002 's involvingly adult surprises ."
+    },
+    {
+      "id": 216,
+      "source_idx": 382,
+      "label": 0,
+      "text": "a great ensemble cast ca n't lift this heartfelt enterprise out of the familiar ."
+    },
+    {
+      "id": 217,
+      "source_idx": 386,
+      "label": 1,
+      "text": "it 's a remarkably solid and subtly satirical tour de force ."
+    },
+    {
+      "id": 218,
+      "source_idx": 388,
+      "label": 0,
+      "text": "when leguizamo finally plugged an irritating character late in the movie ."
+    },
+    {
+      "id": 219,
+      "source_idx": 389,
+      "label": 1,
+      "text": "thekids will probably stay amused at the kaleidoscope of big , colorful characters ."
+    },
+    {
+      "id": 220,
+      "source_idx": 390,
+      "label": 0,
+      "text": "mattei is tiresomely grave and long-winded , as if circularity itself indicated profundity ."
+    },
+    {
+      "id": 221,
+      "source_idx": 392,
+      "label": 0,
+      "text": "an overemphatic , would-be wacky , ultimately tedious sex farce ."
+    },
+    {
+      "id": 222,
+      "source_idx": 393,
+      "label": 1,
+      "text": "it all adds up to good fun ."
+    },
+    {
+      "id": 223,
+      "source_idx": 395,
+      "label": 0,
+      "text": "another in-your-face wallow in the lower depths made by people who have never sung those blues ."
+    },
+    {
+      "id": 224,
+      "source_idx": 397,
+      "label": 1,
+      "text": "it 's worth seeing just on the basis of the wisdom , and at times , the startling optimism , of the children ."
+    },
+    {
+      "id": 225,
+      "source_idx": 398,
+      "label": 1,
+      "text": "despite its title , punch-drunk love is never heavy-handed ."
+    },
+    {
+      "id": 226,
+      "source_idx": 400,
+      "label": 1,
+      "text": "it 's refreshing to see a girl-power movie that does n't feel it has to prove anything ."
+    },
+    {
+      "id": 227,
+      "source_idx": 401,
+      "label": 1,
+      "text": "the film may appear naked in its narrative form ... but it goes deeper than that , to fundamental choices that include the complexity of the catholic doctrine"
+    },
+    {
+      "id": 228,
+      "source_idx": 404,
+      "label": 1,
+      "text": "zhang ... has done an amazing job of getting realistic performances from his mainly nonprofessional cast ."
+    },
+    {
+      "id": 229,
+      "source_idx": 406,
+      "label": 1,
+      "text": "maud and roland 's search for an unknowable past makes for a haunting literary detective story , but labute pulls off a neater trick in possession : he makes language sexy ."
+    },
+    {
+      "id": 230,
+      "source_idx": 410,
+      "label": 1,
+      "text": "what distinguishes time of favor from countless other thrillers is its underlying concern with the consequences of words and with the complicated emotions fueling terrorist acts ."
+    },
+    {
+      "id": 231,
+      "source_idx": 412,
+      "label": 0,
+      "text": "the movie 's accumulated force still feels like an ugly knot tightening in your stomach ."
+    },
+    {
+      "id": 232,
+      "source_idx": 413,
+      "label": 0,
+      "text": "at least one scene is so disgusting that viewers may be hard pressed to retain their lunch ."
+    },
+    {
+      "id": 233,
+      "source_idx": 415,
+      "label": 1,
+      "text": "an operatic , sprawling picture that 's entertainingly acted , magnificently shot and gripping enough to sustain most of its 170-minute length ."
+    },
+    {
+      "id": 234,
+      "source_idx": 417,
+      "label": 1,
+      "text": "uses sharp humor and insight into human nature to examine class conflict , adolescent yearning , the roots of friendship and sexual identity ."
+    },
+    {
+      "id": 235,
+      "source_idx": 419,
+      "label": 0,
+      "text": "i 'm just too bored to care ."
+    },
+    {
+      "id": 236,
+      "source_idx": 420,
+      "label": 0,
+      "text": "one of the more irritating cartoons you will see this , or any , year ."
+    },
+    {
+      "id": 237,
+      "source_idx": 421,
+      "label": 1,
+      "text": "it 's one heck of a character study -- not of hearst or davies but of the unique relationship between them ."
+    },
+    {
+      "id": 238,
+      "source_idx": 425,
+      "label": 1,
+      "text": "while the ideas about techno-saturation are far from novel , they 're presented with a wry dark humor ."
+    },
+    {
+      "id": 239,
+      "source_idx": 426,
+      "label": 1,
+      "text": "charles ' entertaining film chronicles seinfeld 's return to stand-up comedy after the wrap of his legendary sitcom , alongside wannabe comic adams ' attempts to get his shot at the big time ."
+    },
+    {
+      "id": 240,
+      "source_idx": 427,
+      "label": 1,
+      "text": "an exhilarating futuristic thriller-noir , minority report twists the best of technology around a gripping story , delivering a riveting , pulse intensifying escapist adventure of the first order"
+    },
+    {
+      "id": 241,
+      "source_idx": 432,
+      "label": 0,
+      "text": "coughs and sputters on its own postmodern conceit ."
+    },
+    {
+      "id": 242,
+      "source_idx": 433,
+      "label": 1,
+      "text": "the lion king was a roaring success when it was released eight years ago , but on imax it seems better , not just bigger ."
+    },
+    {
+      "id": 243,
+      "source_idx": 435,
+      "label": 1,
+      "text": "a marvel like none you 've seen ."
+    },
+    {
+      "id": 244,
+      "source_idx": 436,
+      "label": 0,
+      "text": "trite , banal , cliched , mostly inoffensive ."
+    },
+    {
+      "id": 245,
+      "source_idx": 437,
+      "label": 1,
+      "text": "immersing us in the endlessly inventive , fiercely competitive world of hip-hop djs , the project is sensational and revelatory , even if scratching makes you itch ."
+    },
+    {
+      "id": 246,
+      "source_idx": 438,
+      "label": 1,
+      "text": "the movie has an infectious exuberance that will engage anyone with a passing interest in the skate/surf culture , the l.a. beach scene and the imaginative ( and sometimes illegal ) ways kids can make a playground out of the refuse of adults ."
+    },
+    {
+      "id": 247,
+      "source_idx": 440,
+      "label": 1,
+      "text": "this is wild surreal stuff , but brilliant and the camera just kind of sits there and lets you look at this and its like you 're going from one room to the next and none of them have any relation to the other ."
+    },
+    {
+      "id": 248,
+      "source_idx": 441,
+      "label": 0,
+      "text": "there is very little dread or apprehension , and though i like the creepy ideas , they are not executed with anything more than perfunctory skill ."
+    },
+    {
+      "id": 249,
+      "source_idx": 444,
+      "label": 0,
+      "text": "the last 20 minutes are somewhat redeeming , but most of the movie is the same teenage american road-trip drek we 've seen before - only this time you have to read the fart jokes"
+    },
+    {
+      "id": 250,
+      "source_idx": 446,
+      "label": 0,
+      "text": "with its dogged hollywood naturalism and the inexorable passage of its characters toward sainthood , windtalkers is nothing but a sticky-sweet soap ."
+    },
+    {
+      "id": 251,
+      "source_idx": 447,
+      "label": 1,
+      "text": "generally , clockstoppers will fulfill your wildest fantasies about being a different kind of time traveler , while happily killing 94 minutes ."
+    },
+    {
+      "id": 252,
+      "source_idx": 448,
+      "label": 1,
+      "text": "something akin to a japanese alice through the looking glass , except that it seems to take itself far more seriously ."
+    },
+    {
+      "id": 253,
+      "source_idx": 449,
+      "label": 0,
+      "text": "oh come on ."
+    },
+    {
+      "id": 254,
+      "source_idx": 450,
+      "label": 1,
+      "text": "a moody , multi-dimensional love story and sci-fi mystery , solaris is a thought-provoking , haunting film that allows the seeds of the imagination to germinate ."
+    },
+    {
+      "id": 255,
+      "source_idx": 454,
+      "label": 0,
+      "text": "even on those rare occasions when the narrator stops yammering , miller 's hand often feels unsure ."
+    },
+    {
+      "id": 256,
+      "source_idx": 457,
+      "label": 1,
+      "text": "it inspires a continuing and deeply satisfying awareness of the best movies as monumental ` picture shows . '"
+    },
+    {
+      "id": 257,
+      "source_idx": 458,
+      "label": 1,
+      "text": "featuring a dangerously seductive performance from the great daniel auteuil , `` sade '' covers the same period as kaufmann 's `` quills '' with more unsettlingly realistic results ."
+    },
+    {
+      "id": 258,
+      "source_idx": 460,
+      "label": 1,
+      "text": "if you are an actor who can relate to the search for inner peace by dramatically depicting the lives of others onstage , then esther 's story is a compelling quest for truth ."
+    },
+    {
+      "id": 259,
+      "source_idx": 461,
+      "label": 0,
+      "text": "it 's too bad that the helping hand he uses to stir his ingredients is also a heavy one ."
+    },
+    {
+      "id": 260,
+      "source_idx": 462,
+      "label": 0,
+      "text": "yes , dull ."
+    },
+    {
+      "id": 261,
+      "source_idx": 463,
+      "label": 0,
+      "text": "some of their jokes work , but most fail miserably and in the end , pumpkin is far more offensive than it is funny ."
+    },
+    {
+      "id": 262,
+      "source_idx": 464,
+      "label": 1,
+      "text": "intriguing documentary which is emotionally diluted by focusing on the story 's least interesting subject ."
+    },
+    {
+      "id": 263,
+      "source_idx": 466,
+      "label": 1,
+      "text": "the inspirational screenplay by mike rich covers a lot of ground , perhaps too much , but ties things together , neatly , by the end ."
+    },
+    {
+      "id": 264,
+      "source_idx": 467,
+      "label": 1,
+      "text": "ramsay , as in ratcatcher , remains a filmmaker with an acid viewpoint and a real gift for teasing chilly poetry out of lives and settings that might otherwise seem drab and sordid ."
+    },
+    {
+      "id": 265,
+      "source_idx": 469,
+      "label": 0,
+      "text": "so unremittingly awful that labeling it a dog probably constitutes cruelty to canines ."
+    },
+    {
+      "id": 266,
+      "source_idx": 470,
+      "label": 1,
+      "text": "reggio 's continual visual barrage is absorbing as well as thought-provoking ."
+    },
+    {
+      "id": 267,
+      "source_idx": 471,
+      "label": 0,
+      "text": "adults will wish the movie were less simplistic , obvious , clumsily plotted and shallowly characterized ."
+    },
+    {
+      "id": 268,
+      "source_idx": 472,
+      "label": 1,
+      "text": "you will emerge with a clearer view of how the gears of justice grind on and the death report comes to share airtime alongside the farm report ."
+    },
+    {
+      "id": 269,
+      "source_idx": 475,
+      "label": 1,
+      "text": "belongs to daniel day-lewis as much as it belongs to martin scorsese ; it 's a memorable performance in a big , brassy , disturbing , unusual and highly successful film ."
+    },
+    {
+      "id": 270,
+      "source_idx": 476,
+      "label": 0,
+      "text": "involves two mysteries -- one it gives away and the other featuring such badly drawn characters that its outcome hardly matters ."
+    },
+    {
+      "id": 271,
+      "source_idx": 477,
+      "label": 0,
+      "text": "a tv style murder mystery with a few big screen moments ( including one that seems to be made for a different film altogether ) ."
+    },
+    {
+      "id": 272,
+      "source_idx": 478,
+      "label": 0,
+      "text": "a by-the-numbers patient/doctor pic that covers all the usual ground"
+    },
+    {
+      "id": 273,
+      "source_idx": 479,
+      "label": 1,
+      "text": "it 's a stunning lyrical work of considerable force and truth ."
+    },
+    {
+      "id": 274,
+      "source_idx": 480,
+      "label": 1,
+      "text": "while undisputed is n't exactly a high , it is a gripping , tidy little movie that takes mr. hill higher than he 's been in a while ."
+    },
+    {
+      "id": 275,
+      "source_idx": 481,
+      "label": 1,
+      "text": "funny but perilously slight ."
+    },
+    {
+      "id": 276,
+      "source_idx": 482,
+      "label": 1,
+      "text": "cq 's reflection of artists and the love of cinema-and-self suggests nothing less than a new voice that deserves to be considered as a possible successor to the best european directors ."
+    },
+    {
+      "id": 277,
+      "source_idx": 491,
+      "label": 0,
+      "text": "as a rumor of angels reveals itself to be a sudsy tub of supernatural hokum , not even ms. redgrave 's noblest efforts can redeem it from hopeless sentimentality ."
+    },
+    {
+      "id": 278,
+      "source_idx": 495,
+      "label": 1,
+      "text": "light years / several warp speeds / levels and levels of dilithium crystals better than the pitiful insurrection ."
+    },
+    {
+      "id": 279,
+      "source_idx": 498,
+      "label": 1,
+      "text": "anchored by friel and williams 's exceptional performances , the film 's power lies in its complexity ."
+    },
+    {
+      "id": 280,
+      "source_idx": 499,
+      "label": 1,
+      "text": "unlike the speedy wham-bam effect of most hollywood offerings , character development -- and more importantly , character empathy -- is at the heart of italian for beginners ."
+    },
+    {
+      "id": 281,
+      "source_idx": 500,
+      "label": 0,
+      "text": "a sequel that 's much too big for its britches ."
+    },
+    {
+      "id": 282,
+      "source_idx": 501,
+      "label": 1,
+      "text": "harrison 's flowers puts its heart in the right place , but its brains are in no particular place at all ."
+    },
+    {
+      "id": 283,
+      "source_idx": 502,
+      "label": 0,
+      "text": "deadeningly dull , mired in convoluted melodrama , nonsensical jargon and stiff-upper-lip laboriousness ."
+    },
+    {
+      "id": 284,
+      "source_idx": 503,
+      "label": 0,
+      "text": "dragonfly has no atmosphere , no tension -- nothing but costner , flailing away ."
+    },
+    {
+      "id": 285,
+      "source_idx": 505,
+      "label": 1,
+      "text": "and that 's a big part of why we go to the movies ."
+    },
+    {
+      "id": 286,
+      "source_idx": 506,
+      "label": 1,
+      "text": "crackerjack entertainment -- nonstop romance , music , suspense and action ."
+    },
+    {
+      "id": 287,
+      "source_idx": 507,
+      "label": 1,
+      "text": "the minor figures surrounding ( bobby ) ... form a gritty urban mosaic ."
+    },
+    {
+      "id": 288,
+      "source_idx": 513,
+      "label": 0,
+      "text": "care deftly captures the wonder and menace of growing up , but he never really embraces the joy of fuhrman 's destructive escapism or the grace-in-rebellion found by his characters ."
+    },
+    {
+      "id": 289,
+      "source_idx": 516,
+      "label": 0,
+      "text": "plays like a volatile and overlong w magazine fashion spread ."
+    },
+    {
+      "id": 290,
+      "source_idx": 518,
+      "label": 1,
+      "text": "michael gerbosi 's script is economically packed with telling scenes ."
+    },
+    {
+      "id": 291,
+      "source_idx": 519,
+      "label": 0,
+      "text": "moretti 's compelling anatomy of grief and the difficult process of adapting to loss ."
+    },
+    {
+      "id": 292,
+      "source_idx": 520,
+      "label": 1,
+      "text": "so refreshingly incisive is grant that for the first time he 'll probably appeal more to guys than to their girlfriends who drag them to this movie for the hugh factor ."
+    },
+    {
+      "id": 293,
+      "source_idx": 521,
+      "label": 0,
+      "text": "comes off like a rejected abc afterschool special , freshened up by the dunce of a screenwriting 101 class ."
+    },
+    {
+      "id": 294,
+      "source_idx": 522,
+      "label": 0,
+      "text": "it has its moments of swaggering camaraderie , but more often just feels generic , derivative and done to death ."
+    },
+    {
+      "id": 295,
+      "source_idx": 523,
+      "label": 1,
+      "text": "a romantic comedy enriched by a sharp eye for manners and mores ."
+    },
+    {
+      "id": 296,
+      "source_idx": 524,
+      "label": 1,
+      "text": "the fly-on-the-wall method used to document rural french school life is a refreshing departure from the now more prevalent technique of the docu-makers being a visible part of their work ."
+    },
+    {
+      "id": 297,
+      "source_idx": 525,
+      "label": 1,
+      "text": "rare birds has more than enough charm to make it memorable ."
+    },
+    {
+      "id": 298,
+      "source_idx": 526,
+      "label": 0,
+      "text": "it 's a bit disappointing that it only manages to be decent instead of dead brilliant ."
+    },
+    {
+      "id": 299,
+      "source_idx": 527,
+      "label": 0,
+      "text": "it has all the excitement of eating oatmeal ."
+    },
+    {
+      "id": 300,
+      "source_idx": 529,
+      "label": 0,
+      "text": "for close to two hours the audience is forced to endure three terminally depressed , mostly inarticulate , hyper dysfunctional families for the price of one ."
+    },
+    {
+      "id": 301,
+      "source_idx": 530,
+      "label": 1,
+      "text": "a superbly acted and funny/gritty fable of the humanizing of one woman at the hands of the unseen forces of fate ."
+    },
+    {
+      "id": 302,
+      "source_idx": 531,
+      "label": 0,
+      "text": "( t ) here 's only so much anyone can do with a florid , overplotted , anne rice rock 'n' roll vampire novel before the built-in silliness of the whole affair defeats them ."
+    },
+    {
+      "id": 303,
+      "source_idx": 532,
+      "label": 1,
+      "text": "for anyone unfamiliar with pentacostal practices in general and theatrical phenomenon of hell houses in particular , it 's an eye-opener ."
+    },
+    {
+      "id": 304,
+      "source_idx": 534,
+      "label": 1,
+      "text": "i just loved every minute of this film ."
+    },
+    {
+      "id": 305,
+      "source_idx": 535,
+      "label": 1,
+      "text": "a quiet , pure , elliptical film"
+    },
+    {
+      "id": 306,
+      "source_idx": 536,
+      "label": 0,
+      "text": "a disappointment for those who love alternate versions of the bard , particularly ones that involve deep fryers and hamburgers ."
+    },
+    {
+      "id": 307,
+      "source_idx": 542,
+      "label": 0,
+      "text": "there 's no emotional pulse to solaris ."
+    },
+    {
+      "id": 308,
+      "source_idx": 543,
+      "label": 0,
+      "text": "for each chuckle there are at least 10 complete misses , many coming from the amazingly lifelike tara reid , whose acting skills are comparable to a cardboard cutout ."
+    },
+    {
+      "id": 309,
+      "source_idx": 547,
+      "label": 0,
+      "text": "the film is based on truth and yet there is something about it that feels incomplete , as if the real story starts just around the corner ."
+    },
+    {
+      "id": 310,
+      "source_idx": 548,
+      "label": 0,
+      "text": "i 've always dreamed of attending cannes , but after seeing this film , it 's not that big a deal ."
+    },
+    {
+      "id": 311,
+      "source_idx": 549,
+      "label": 0,
+      "text": "a coarse and stupid gross-out ."
+    },
+    {
+      "id": 312,
+      "source_idx": 550,
+      "label": 0,
+      "text": "... nothing scary here except for some awful acting and lame special effects ."
+    },
+    {
+      "id": 313,
+      "source_idx": 551,
+      "label": 0,
+      "text": "nothing in waking up in reno ever inspired me to think of its inhabitants as anything more than markers in a screenplay ."
+    },
+    {
+      "id": 314,
+      "source_idx": 553,
+      "label": 1,
+      "text": "so unassuming and pure of heart , you ca n't help but warmly extend your arms and yell ` safe ! '"
+    },
+    {
+      "id": 315,
+      "source_idx": 554,
+      "label": 0,
+      "text": "it treats women like idiots ."
+    },
+    {
+      "id": 316,
+      "source_idx": 557,
+      "label": 1,
+      "text": "one of the best films of the year with its exploration of the obstacles to happiness faced by five contemporary individuals ... a psychological masterpiece ."
+    },
+    {
+      "id": 317,
+      "source_idx": 558,
+      "label": 1,
+      "text": "although german cooking does not come readily to mind when considering the world 's best cuisine , mostly martha could make deutchland a popular destination for hungry tourists ."
+    },
+    {
+      "id": 318,
+      "source_idx": 559,
+      "label": 0,
+      "text": "if the first men in black was money , the second is small change ."
+    },
+    {
+      "id": 319,
+      "source_idx": 561,
+      "label": 1,
+      "text": "another one of those estrogen overdose movies like `` divine secrets of the ya ya sisterhood , '' except that the writing , acting and character development are a lot better ."
+    },
+    {
+      "id": 320,
+      "source_idx": 562,
+      "label": 0,
+      "text": "scorsese does n't give us a character worth giving a damn about ."
+    },
+    {
+      "id": 321,
+      "source_idx": 564,
+      "label": 0,
+      "text": "the plot convolutions ultimately add up to nothing more than jerking the audience 's chain ."
+    },
+    {
+      "id": 322,
+      "source_idx": 566,
+      "label": 0,
+      "text": "does little more than play an innocuous game of fill-in - the-blanks with a tragic past ."
+    },
+    {
+      "id": 323,
+      "source_idx": 567,
+      "label": 1,
+      "text": "feature debuter d.j. caruso directs a crack ensemble cast , bringing screenwriter tony gayton 's narcotics noir to life ."
+    },
+    {
+      "id": 324,
+      "source_idx": 568,
+      "label": 0,
+      "text": "it does nothing new with the old story , except to show fisticuffs in this sort of stop-go slow motion that makes the gang rumbles look like they 're being streamed over a 28k modem ."
+    },
+    {
+      "id": 325,
+      "source_idx": 570,
+      "label": 1,
+      "text": "seldahl 's barbara is a precise and moving portrait of someone whose world is turned upside down , first by passion and then by illness ."
+    },
+    {
+      "id": 326,
+      "source_idx": 572,
+      "label": 0,
+      "text": "the film 's tone and pacing are off almost from the get-go ."
+    },
+    {
+      "id": 327,
+      "source_idx": 575,
+      "label": 0,
+      "text": "( director ) o'fallon manages to put some lovely pictures up on the big screen , but his skill at telling a story -- he also contributed to the screenplay -- falls short ."
+    },
+    {
+      "id": 328,
+      "source_idx": 577,
+      "label": 1,
+      "text": "though only 60 minutes long , the film is packed with information and impressions ."
+    },
+    {
+      "id": 329,
+      "source_idx": 580,
+      "label": 0,
+      "text": "it takes a certain kind of horror movie to qualify as ` worse than expected , ' but ghost ship somehow manages to do exactly that ."
+    },
+    {
+      "id": 330,
+      "source_idx": 581,
+      "label": 0,
+      "text": "it can not be enjoyed , even on the level that one enjoys a bad slasher flick , primarily because it is dull ."
+    },
+    {
+      "id": 331,
+      "source_idx": 584,
+      "label": 0,
+      "text": "a hamfisted romantic comedy that makes our girl the hapless facilitator of an extended cheap shot across the mason-dixon line ."
+    },
+    {
+      "id": 332,
+      "source_idx": 585,
+      "label": 0,
+      "text": "one of those pictures whose promising , if rather precious , premise is undercut by amateurish execution ."
+    },
+    {
+      "id": 333,
+      "source_idx": 590,
+      "label": 0,
+      "text": "this movie is something of an impostor itself , stretching and padding its material in a blur of dead ends and distracting camera work ."
+    },
+    {
+      "id": 334,
+      "source_idx": 594,
+      "label": 1,
+      "text": "building slowly and subtly , the film , sporting a breezy spontaneity and realistically drawn characterizations , develops into a significant character study that is both moving and wise ."
+    },
+    {
+      "id": 335,
+      "source_idx": 595,
+      "label": 0,
+      "text": "all the amped-up tony hawk-style stunts and thrashing rap-metal ca n't disguise the fact that , really , we 've been here , done that ."
+    },
+    {
+      "id": 336,
+      "source_idx": 598,
+      "label": 0,
+      "text": "nonsensical , dull `` cyber-horror '' flick is a grim , hollow exercise in flat scares and bad acting ."
+    },
+    {
+      "id": 337,
+      "source_idx": 599,
+      "label": 0,
+      "text": "big fat waste of time ."
+    },
+    {
+      "id": 338,
+      "source_idx": 601,
+      "label": 0,
+      "text": "fancy a real downer ?"
+    },
+    {
+      "id": 339,
+      "source_idx": 602,
+      "label": 1,
+      "text": "instead , he shows them the respect they are due ."
+    },
+    {
+      "id": 340,
+      "source_idx": 606,
+      "label": 0,
+      "text": "makes for a pretty unpleasant viewing experience ."
+    },
+    {
+      "id": 341,
+      "source_idx": 607,
+      "label": 1,
+      "text": "ahhhh ... revenge is sweet !"
+    },
+    {
+      "id": 342,
+      "source_idx": 608,
+      "label": 1,
+      "text": "highbrow self-appointed guardians of culture need not apply , but those who loved cool as ice have at last found a worthy follow-up ."
+    },
+    {
+      "id": 343,
+      "source_idx": 609,
+      "label": 1,
+      "text": "nine queens is not only than a frighteningly capable debut and genre piece , but also a snapshot of a dangerous political situation on the verge of coming to a head ."
+    },
+    {
+      "id": 344,
+      "source_idx": 610,
+      "label": 0,
+      "text": "like you could n't smell this turkey rotting from miles away ."
+    },
+    {
+      "id": 345,
+      "source_idx": 613,
+      "label": 1,
+      "text": "... takes the beauty of baseball and melds it with a story that could touch anyone regardless of their familiarity with the sport"
+    },
+    {
+      "id": 346,
+      "source_idx": 614,
+      "label": 1,
+      "text": "against all odds in heaven and hell , it creeped me out just fine ."
+    },
+    {
+      "id": 347,
+      "source_idx": 618,
+      "label": 0,
+      "text": "without non-stop techno or the existential overtones of a kieslowski morality tale , maelström is just another winter sleepers ."
+    },
+    {
+      "id": 348,
+      "source_idx": 619,
+      "label": 0,
+      "text": "an unclassifiably awful study in self - and audience-abuse ."
+    },
+    {
+      "id": 349,
+      "source_idx": 620,
+      "label": 0,
+      "text": "the moviegoing equivalent of going to a dinner party and being forced to watch the host and hostess 's home video of their baby 's birth ."
+    },
+    {
+      "id": 350,
+      "source_idx": 622,
+      "label": 1,
+      "text": "few films capture so perfectly the hopes and dreams of little boys on baseball fields as well as the grown men who sit in the stands ."
+    },
+    {
+      "id": 351,
+      "source_idx": 623,
+      "label": 1,
+      "text": "it is amusing , and that 's all it needs to be ."
+    },
+    {
+      "id": 352,
+      "source_idx": 624,
+      "label": 1,
+      "text": "challenging , intermittently engrossing and unflaggingly creative ."
+    },
+    {
+      "id": 353,
+      "source_idx": 625,
+      "label": 1,
+      "text": "for the most part stevens glides through on some solid performances and witty dialogue ."
+    },
+    {
+      "id": 354,
+      "source_idx": 627,
+      "label": 0,
+      "text": "nervous breakdowns are not entertaining ."
+    },
+    {
+      "id": 355,
+      "source_idx": 629,
+      "label": 0,
+      "text": "excessive , profane , packed with cartoonish violence and comic-strip characters ."
+    },
+    {
+      "id": 356,
+      "source_idx": 630,
+      "label": 1,
+      "text": "a taut psychological thriller that does n't waste a moment of its two-hour running time ."
+    },
+    {
+      "id": 357,
+      "source_idx": 631,
+      "label": 0,
+      "text": "burns never really harnesses to full effect the energetic cast ."
+    },
+    {
+      "id": 358,
+      "source_idx": 632,
+      "label": 0,
+      "text": "just embarrassment and a vague sense of shame ."
+    },
+    {
+      "id": 359,
+      "source_idx": 633,
+      "label": 1,
+      "text": "still , as a visual treat , the film is almost unsurpassed ."
+    },
+    {
+      "id": 360,
+      "source_idx": 634,
+      "label": 1,
+      "text": "harris commands the screen , using his frailty to suggest the ravages of a life of corruption and ruthlessness ."
+    },
+    {
+      "id": 361,
+      "source_idx": 636,
+      "label": 1,
+      "text": "offers much to enjoy ... and a lot to mull over in terms of love , loyalty and the nature of staying friends ."
+    },
+    {
+      "id": 362,
+      "source_idx": 637,
+      "label": 0,
+      "text": "the piquant story needs more dramatic meat on its bones ."
+    },
+    {
+      "id": 363,
+      "source_idx": 638,
+      "label": 1,
+      "text": "my wife is an actress is an utterly charming french comedy that feels so american in sensibility and style it 's virtually its own hollywood remake ."
+    },
+    {
+      "id": 364,
+      "source_idx": 640,
+      "label": 1,
+      "text": "an important movie , a reminder of the power of film to move us and to make us examine our values ."
+    },
+    {
+      "id": 365,
+      "source_idx": 643,
+      "label": 1,
+      "text": "the jabs it employs are short , carefully placed and dead-center ."
+    },
+    {
+      "id": 366,
+      "source_idx": 645,
+      "label": 0,
+      "text": "the words , ` frankly , my dear , i do n't give a damn , ' have never been more appropriate ."
+    },
+    {
+      "id": 367,
+      "source_idx": 646,
+      "label": 0,
+      "text": "the longer the movie goes , the worse it gets , but it 's actually pretty good in the first few minutes ."
+    },
+    {
+      "id": 368,
+      "source_idx": 647,
+      "label": 0,
+      "text": "too much of the humor falls flat ."
+    },
+    {
+      "id": 369,
+      "source_idx": 650,
+      "label": 0,
+      "text": "too slow , too long and too little happens ."
+    },
+    {
+      "id": 370,
+      "source_idx": 652,
+      "label": 0,
+      "text": "very bad ."
+    },
+    {
+      "id": 371,
+      "source_idx": 654,
+      "label": 0,
+      "text": "a science-fiction pastiche so lacking in originality that if you stripped away its inspirations there would be precious little left ."
+    },
+    {
+      "id": 372,
+      "source_idx": 655,
+      "label": 1,
+      "text": "birthday girl is an amusing joy ride , with some surprisingly violent moments ."
+    },
+    {
+      "id": 373,
+      "source_idx": 657,
+      "label": 0,
+      "text": "expect the same-old , lame-old slasher nonsense , just with different scenery ."
+    },
+    {
+      "id": 374,
+      "source_idx": 658,
+      "label": 1,
+      "text": "a smart , witty follow-up ."
+    },
+    {
+      "id": 375,
+      "source_idx": 659,
+      "label": 0,
+      "text": "chabrol has taken promising material for a black comedy and turned it instead into a somber chamber drama ."
+    },
+    {
+      "id": 376,
+      "source_idx": 663,
+      "label": 1,
+      "text": "it will grip even viewers who are n't interested in rap , as it cuts to the heart of american society in an unnerving way ."
+    },
+    {
+      "id": 377,
+      "source_idx": 665,
+      "label": 1,
+      "text": "and if you 're not nearly moved to tears by a couple of scenes , you 've got ice water in your veins ."
+    },
+    {
+      "id": 378,
+      "source_idx": 666,
+      "label": 1,
+      "text": "richard gere and diane lane put in fine performances as does french actor oliver martinez ."
+    },
+    {
+      "id": 379,
+      "source_idx": 668,
+      "label": 0,
+      "text": "there are plot holes big enough for shamu the killer whale to swim through ."
+    },
+    {
+      "id": 380,
+      "source_idx": 669,
+      "label": 1,
+      "text": "preaches to two completely different choirs at the same time , which is a pretty amazing accomplishment ."
+    },
+    {
+      "id": 381,
+      "source_idx": 670,
+      "label": 0,
+      "text": "verbinski implements every hack-artist trick to give us the ooky-spookies ."
+    },
+    {
+      "id": 382,
+      "source_idx": 672,
+      "label": 0,
+      "text": "in all , this is a watchable movie that 's not quite the memorable experience it might have been ."
+    },
+    {
+      "id": 383,
+      "source_idx": 673,
+      "label": 1,
+      "text": "drops you into a dizzying , volatile , pressure-cooker of a situation that quickly snowballs out of control , while focusing on the what much more than the why ."
+    },
+    {
+      "id": 384,
+      "source_idx": 674,
+      "label": 1,
+      "text": "atom egoyan has conjured up a multilayered work that tackles any number of fascinating issues"
+    },
+    {
+      "id": 385,
+      "source_idx": 675,
+      "label": 1,
+      "text": "slick piece of cross-promotion ."
+    },
+    {
+      "id": 386,
+      "source_idx": 676,
+      "label": 0,
+      "text": "well-nigh unendurable ... though the picture strains to become cinematic poetry , it remains depressingly prosaic and dull ."
+    },
+    {
+      "id": 387,
+      "source_idx": 680,
+      "label": 1,
+      "text": "the vitality of the actors keeps the intensity of the film high , even as the strafings blend together ."
+    },
+    {
+      "id": 388,
+      "source_idx": 682,
+      "label": 0,
+      "text": "in the end , the movie collapses on its shaky foundation despite the best efforts of director joe carnahan ."
+    },
+    {
+      "id": 389,
+      "source_idx": 684,
+      "label": 1,
+      "text": "a study in shades of gray , offering itself up in subtle plot maneuvers ..."
+    },
+    {
+      "id": 390,
+      "source_idx": 686,
+      "label": 1,
+      "text": "more romantic , more emotional and ultimately more satisfying than the teary-eyed original ."
+    },
+    {
+      "id": 391,
+      "source_idx": 689,
+      "label": 0,
+      "text": "once the 50 year old benigni appears as the title character , we find ourselves longing for the block of wood to come back ."
+    },
+    {
+      "id": 392,
+      "source_idx": 690,
+      "label": 0,
+      "text": "stultifyingly , dumbfoundingly , mind-numbingly bad ."
+    },
+    {
+      "id": 393,
+      "source_idx": 692,
+      "label": 0,
+      "text": "sustains its dreamlike glide through a succession of cheesy coincidences and voluptuous cheap effects , not the least of which is rebecca romijn-stamos ."
+    },
+    {
+      "id": 394,
+      "source_idx": 696,
+      "label": 1,
+      "text": "for the first time in years , de niro digs deep emotionally , perhaps because he 's been stirred by the powerful work of his co-stars ."
+    },
+    {
+      "id": 395,
+      "source_idx": 697,
+      "label": 1,
+      "text": "not since tom cruise in risky business has an actor made such a strong impression in his underwear ."
+    },
+    {
+      "id": 396,
+      "source_idx": 698,
+      "label": 1,
+      "text": "an interesting story with a pertinent ( cinematically unique ) message , told fairly well and scored to perfection , i found myself struggling to put my finger on that elusive `` missing thing . ''"
+    },
+    {
+      "id": 397,
+      "source_idx": 700,
+      "label": 0,
+      "text": "is the time really ripe for a warmed-over james bond adventure , with a village idiot as the 007 clone ?"
+    },
+    {
+      "id": 398,
+      "source_idx": 702,
+      "label": 0,
+      "text": "the reality of the new live-action pinocchio he directed , cowrote and starred in borders on the grotesque ."
+    },
+    {
+      "id": 399,
+      "source_idx": 705,
+      "label": 0,
+      "text": "every time you look , sweet home alabama is taking another bummer of a wrong turn ."
+    },
+    {
+      "id": 400,
+      "source_idx": 706,
+      "label": 0,
+      "text": "how do you spell cliché ?"
+    },
+    {
+      "id": 401,
+      "source_idx": 709,
+      "label": 0,
+      "text": "i thought my own watch had stopped keeping time as i slogged my way through clockstoppers ."
+    },
+    {
+      "id": 402,
+      "source_idx": 713,
+      "label": 0,
+      "text": "corpus collosum -- while undeniably interesting -- wore out its welcome well before the end credits rolled about 45 minutes in ."
+    },
+    {
+      "id": 403,
+      "source_idx": 714,
+      "label": 1,
+      "text": "( a ) n utterly charming and hilarious film that reminded me of the best of the disney comedies from the 60s ."
+    },
+    {
+      "id": 404,
+      "source_idx": 715,
+      "label": 0,
+      "text": "there 's too much falseness to the second half , and what began as an intriguing look at youth fizzles into a dull , ridiculous attempt at heart-tugging ."
+    },
+    {
+      "id": 405,
+      "source_idx": 716,
+      "label": 0,
+      "text": "wince-inducing dialogue , thrift-shop costumes , prosthetic makeup by silly putty and kmart blue-light-special effects all conspire to test trekkie loyalty ."
+    },
+    {
+      "id": 406,
+      "source_idx": 717,
+      "label": 1,
+      "text": "a rigorously structured and exquisitely filmed drama about a father and son connection that is a brief shooting star of love ."
+    },
+    {
+      "id": 407,
+      "source_idx": 718,
+      "label": 1,
+      "text": "this is human comedy at its most amusing , interesting and confirming ."
+    },
+    {
+      "id": 408,
+      "source_idx": 719,
+      "label": 0,
+      "text": "whaley 's determination to immerse you in sheer , unrelenting wretchedness is exhausting ."
+    },
+    {
+      "id": 409,
+      "source_idx": 720,
+      "label": 1,
+      "text": "worth watching for dong jie 's performance -- and for the way it documents a culture in the throes of rapid change ."
+    },
+    {
+      "id": 410,
+      "source_idx": 722,
+      "label": 0,
+      "text": "too restrained to be a freak show , too mercenary and obvious to be cerebral , too dull and pretentious to be engaging ... the isle defies an easy categorization ."
+    },
+    {
+      "id": 411,
+      "source_idx": 723,
+      "label": 1,
+      "text": "vera 's three actors -- mollà , gil and bardem -- excel in insightful , empathetic performances ."
+    },
+    {
+      "id": 412,
+      "source_idx": 724,
+      "label": 0,
+      "text": "it 's everything you do n't go to the movies for ."
+    },
+    {
+      "id": 413,
+      "source_idx": 725,
+      "label": 1,
+      "text": "( grant 's ) bumbling magic takes over the film , and it turns out to be another winning star vehicle ."
+    },
+    {
+      "id": 414,
+      "source_idx": 726,
+      "label": 1,
+      "text": "it gets onto the screen just about as much of the novella as one could reasonably expect , and is engrossing and moving in its own right ."
+    },
+    {
+      "id": 415,
+      "source_idx": 727,
+      "label": 0,
+      "text": "velocity represents everything wrong with '' independent film '' as a commodified , sold-out concept on the american filmmaking scene ."
+    },
+    {
+      "id": 416,
+      "source_idx": 729,
+      "label": 1,
+      "text": "the piece plays as well as it does thanks in large measure to anspaugh 's three lead actresses ."
+    },
+    {
+      "id": 417,
+      "source_idx": 732,
+      "label": 0,
+      "text": "like being trapped at a perpetual frat party ... how can something so gross be so boring ?"
+    },
+    {
+      "id": 418,
+      "source_idx": 733,
+      "label": 0,
+      "text": "the man from elysian fields is a cold , bliss-less work that groans along thinking itself some important comment on how life throws us some beguiling curves ."
+    },
+    {
+      "id": 419,
+      "source_idx": 735,
+      "label": 0,
+      "text": "the experience of going to a film festival is a rewarding one ; the experiencing of sampling one through this movie is not ."
+    },
+    {
+      "id": 420,
+      "source_idx": 737,
+      "label": 1,
+      "text": "my big fat greek wedding uses stereotypes in a delightful blend of sweet romance and lovingly dished out humor ."
+    },
+    {
+      "id": 421,
+      "source_idx": 739,
+      "label": 1,
+      "text": "oscar wilde 's masterpiece , the importance of being earnest , may be the best play of the 19th century ."
+    },
+    {
+      "id": 422,
+      "source_idx": 740,
+      "label": 1,
+      "text": "jose campanella delivers a loosely autobiographical story brushed with sentimentality but brimming with gentle humor , bittersweet pathos , and lyric moments that linger like snapshots of memory ."
+    },
+    {
+      "id": 423,
+      "source_idx": 741,
+      "label": 1,
+      "text": "but it still jingles in the pocket ."
+    },
+    {
+      "id": 424,
+      "source_idx": 742,
+      "label": 1,
+      "text": "it 's a demented kitsch mess ( although the smeary digital video does match the muddled narrative ) , but it 's savvy about celebrity and has more guts and energy than much of what will open this year ."
+    },
+    {
+      "id": 425,
+      "source_idx": 743,
+      "label": 0,
+      "text": "you really have to wonder how on earth anyone , anywhere could have thought they 'd make audiences guffaw with a script as utterly diabolical as this ."
+    },
+    {
+      "id": 426,
+      "source_idx": 744,
+      "label": 1,
+      "text": "one from the heart ."
+    },
+    {
+      "id": 427,
+      "source_idx": 745,
+      "label": 0,
+      "text": "made with no discernible craft and monstrously sanctimonious in dealing with childhood loss ."
+    },
+    {
+      "id": 428,
+      "source_idx": 746,
+      "label": 1,
+      "text": "people cinema at its finest ."
+    },
+    {
+      "id": 429,
+      "source_idx": 747,
+      "label": 1,
+      "text": "what 's surprising about full frontal is that despite its overt self-awareness , parts of the movie still manage to break past the artifice and thoroughly engage you ."
+    },
+    {
+      "id": 430,
+      "source_idx": 748,
+      "label": 0,
+      "text": "and when you 're talking about a slapstick comedy , that 's a pretty big problem ."
+    },
+    {
+      "id": 431,
+      "source_idx": 749,
+      "label": 1,
+      "text": "a working class `` us vs. them '' opera that leaves no heartstring untugged and no liberal cause unplundered ."
+    },
+    {
+      "id": 432,
+      "source_idx": 752,
+      "label": 0,
+      "text": "like watching a dress rehearsal the week before the show goes up : everything 's in place but something 's just a little off-kilter ."
+    },
+    {
+      "id": 433,
+      "source_idx": 757,
+      "label": 0,
+      "text": "there 's enough melodrama in this magnolia primavera to make pta proud yet director muccino 's characters are less worthy of puccini than they are of daytime television ."
+    },
+    {
+      "id": 434,
+      "source_idx": 758,
+      "label": 1,
+      "text": "may be far from the best of the series , but it 's assured , wonderfully respectful of its past and thrilling enough to make it abundantly clear that this movie phenomenon has once again reinvented itself for a new generation ."
+    },
+    {
+      "id": 435,
+      "source_idx": 759,
+      "label": 0,
+      "text": "if there 's one thing this world needs less of , it 's movies about college that are written and directed by people who could n't pass an entrance exam ."
+    },
+    {
+      "id": 436,
+      "source_idx": 763,
+      "label": 1,
+      "text": "there 's something auspicious , and daring , too , about the artistic instinct that pushes a majority-oriented director like steven spielberg to follow a.i. with this challenging report so liable to unnerve the majority ."
+    },
+    {
+      "id": 437,
+      "source_idx": 767,
+      "label": 1,
+      "text": "a film about a young man finding god that is accessible and touching to the marrow ."
+    },
+    {
+      "id": 438,
+      "source_idx": 769,
+      "label": 1,
+      "text": "an infectious cultural fable with a tasty balance of family drama and frenetic comedy ."
+    },
+    {
+      "id": 439,
+      "source_idx": 771,
+      "label": 0,
+      "text": "very special effects , brilliantly bold colors and heightened reality ca n't hide the giant achilles ' heel in `` stuart little 2 `` : there 's just no story , folks ."
+    },
+    {
+      "id": 440,
+      "source_idx": 772,
+      "label": 1,
+      "text": "not the kind of film that will appeal to a mainstream american audience , but there is a certain charm about the film that makes it a suitable entry into the fest circuit ."
+    },
+    {
+      "id": 441,
+      "source_idx": 773,
+      "label": 1,
+      "text": "it 's a beautiful madness ."
+    },
+    {
+      "id": 442,
+      "source_idx": 775,
+      "label": 0,
+      "text": "not really bad so much as distasteful : we need kidnapping suspense dramas right now like we need doomsday thrillers ."
+    },
+    {
+      "id": 443,
+      "source_idx": 778,
+      "label": 1,
+      "text": "one of the most significant moviegoing pleasures of the year ."
+    },
+    {
+      "id": 444,
+      "source_idx": 779,
+      "label": 0,
+      "text": "prurient playthings aside , there 's little to love about this english trifle ."
+    },
+    {
+      "id": 445,
+      "source_idx": 780,
+      "label": 1,
+      "text": "a grimly competent and stolid and earnest military courtroom drama ."
+    },
+    {
+      "id": 446,
+      "source_idx": 781,
+      "label": 0,
+      "text": "at once half-baked and overheated ."
+    },
+    {
+      "id": 447,
+      "source_idx": 783,
+      "label": 1,
+      "text": "the movie does a good job of laying out some of the major issues that we encounter as we journey through life ."
+    },
+    {
+      "id": 448,
+      "source_idx": 785,
+      "label": 1,
+      "text": "aside from minor tinkering , this is the same movie you probably loved in 1994 , except that it looks even better ."
+    },
+    {
+      "id": 449,
+      "source_idx": 786,
+      "label": 0,
+      "text": "the film makes a fatal mistake : it asks us to care about a young man whose only apparent virtue is that he is not quite as unpleasant as some of the people in his life ."
+    },
+    {
+      "id": 450,
+      "source_idx": 787,
+      "label": 0,
+      "text": "a valueless kiddie paean to pro basketball underwritten by the nba ."
+    },
+    {
+      "id": 451,
+      "source_idx": 790,
+      "label": 0,
+      "text": "that 's a cheat ."
+    },
+    {
+      "id": 452,
+      "source_idx": 793,
+      "label": 1,
+      "text": "... an otherwise intense , twist-and-turn thriller that certainly should n't hurt talented young gaghan 's resume ."
+    },
+    {
+      "id": 453,
+      "source_idx": 795,
+      "label": 0,
+      "text": "the film contains no good jokes , no good scenes , barely a moment when carvey 's saturday night live-honed mimicry rises above the level of embarrassment ."
+    },
+    {
+      "id": 454,
+      "source_idx": 797,
+      "label": 0,
+      "text": "it 's not original , and , robbed of the element of surprise , it does n't have any huge laughs in its story of irresponsible cops who love to play pranks ."
+    },
+    {
+      "id": 455,
+      "source_idx": 798,
+      "label": 0,
+      "text": "though moonlight mile is replete with acclaimed actors and actresses and tackles a subject that 's potentially moving , the movie is too predictable and too self-conscious to reach a level of high drama ."
+    },
+    {
+      "id": 456,
+      "source_idx": 799,
+      "label": 1,
+      "text": "a tender , witty , captivating film about friendship , love , memory , trust and loyalty ."
+    },
+    {
+      "id": 457,
+      "source_idx": 802,
+      "label": 0,
+      "text": "this nickleby thing might have more homosexual undertones than an eddie murphy film ."
+    },
+    {
+      "id": 458,
+      "source_idx": 803,
+      "label": 1,
+      "text": "bogdanovich tantalizes by offering a peep show into the lives of the era 's creme de la celluloid ."
+    },
+    {
+      "id": 459,
+      "source_idx": 805,
+      "label": 0,
+      "text": "irwin is a man with enough charisma and audacity to carry a dozen films , but this particular result is ultimately held back from being something greater ."
+    },
+    {
+      "id": 460,
+      "source_idx": 806,
+      "label": 1,
+      "text": "griffiths proves she 's that rare luminary who continually raises the standard of her profession ."
+    },
+    {
+      "id": 461,
+      "source_idx": 809,
+      "label": 1,
+      "text": "a lean , deftly shot , well-acted , weirdly retro thriller that recalls a raft of '60s and '70s european-set spy pictures ."
+    },
+    {
+      "id": 462,
+      "source_idx": 810,
+      "label": 1,
+      "text": "this is a good script , good dialogue , funny even for adults ."
+    },
+    {
+      "id": 463,
+      "source_idx": 811,
+      "label": 0,
+      "text": "the affectionate loopiness that once seemed congenital to demme 's perspective has a tough time emerging from between the badly dated cutesy-pie mystery scenario and the newfangled hollywood post-production effects ."
+    },
+    {
+      "id": 464,
+      "source_idx": 815,
+      "label": 1,
+      "text": "a delightful coming-of-age story ."
+    },
+    {
+      "id": 465,
+      "source_idx": 816,
+      "label": 1,
+      "text": "a spellbinding african film about the modern condition of rootlessness , a state experienced by millions around the globe ."
+    },
+    {
+      "id": 466,
+      "source_idx": 817,
+      "label": 1,
+      "text": "a strangely compelling and brilliantly acted psychological drama ."
+    },
+    {
+      "id": 467,
+      "source_idx": 818,
+      "label": 0,
+      "text": "the only excitement comes when the credits finally roll and you get to leave the theater ."
+    },
+    {
+      "id": 468,
+      "source_idx": 819,
+      "label": 0,
+      "text": "the movie is dawn of the dead crossed with john carpenter 's ghosts of mars , with zombies not as ghoulish as the first and trains not as big as the second ."
+    },
+    {
+      "id": 469,
+      "source_idx": 820,
+      "label": 1,
+      "text": "it has the charm of the original american road movies , feasting on the gorgeous , ramshackle landscape of the filmmaker 's motherland ."
+    },
+    {
+      "id": 470,
+      "source_idx": 822,
+      "label": 0,
+      "text": "it 's a buggy drag ."
+    },
+    {
+      "id": 471,
+      "source_idx": 823,
+      "label": 1,
+      "text": "it wants to tweak them with a taste of tangy new humor ."
+    },
+    {
+      "id": 472,
+      "source_idx": 824,
+      "label": 0,
+      "text": "late marriage 's stiffness is unlikely to demonstrate the emotional clout to sweep u.s. viewers off their feet ."
+    },
+    {
+      "id": 473,
+      "source_idx": 825,
+      "label": 1,
+      "text": "candid and comfortable ; a film that deftly balances action and reflection as it lets you grasp and feel the passion others have for their work ."
+    },
+    {
+      "id": 474,
+      "source_idx": 826,
+      "label": 1,
+      "text": "a quiet treasure -- a film to be savored ."
+    },
+    {
+      "id": 475,
+      "source_idx": 827,
+      "label": 0,
+      "text": "the movie , directed by mick jackson , leaves no cliche unturned , from the predictable plot to the characters straight out of central casting ."
+    },
+    {
+      "id": 476,
+      "source_idx": 829,
+      "label": 0,
+      "text": "teen movies have really hit the skids ."
+    },
+    {
+      "id": 477,
+      "source_idx": 830,
+      "label": 1,
+      "text": "woody allen 's latest is an ambling , broad comedy about all there is to love -- and hate -- about the movie biz ."
+    },
+    {
+      "id": 478,
+      "source_idx": 832,
+      "label": 0,
+      "text": "manages to show life in all of its banality when the intention is quite the opposite ."
+    },
+    {
+      "id": 479,
+      "source_idx": 834,
+      "label": 1,
+      "text": "collateral damage finally delivers the goods for schwarzenegger fans ."
+    },
+    {
+      "id": 480,
+      "source_idx": 836,
+      "label": 0,
+      "text": "it 's too self-important and plodding to be funny , and too clipped and abbreviated to be an epic ."
+    },
+    {
+      "id": 481,
+      "source_idx": 837,
+      "label": 1,
+      "text": "will amuse and provoke adventurous adults in specialty venues ."
+    },
+    {
+      "id": 482,
+      "source_idx": 838,
+      "label": 0,
+      "text": "sometimes seems less like storytelling than something the otherwise compelling director needed to get off his chest ."
+    },
+    {
+      "id": 483,
+      "source_idx": 842,
+      "label": 0,
+      "text": "a better title , for all concerned , might be swept under the rug ."
+    },
+    {
+      "id": 484,
+      "source_idx": 844,
+      "label": 0,
+      "text": "given how heavy-handed and portent-heavy it is , this could be the worst thing soderbergh has ever done ."
+    },
+    {
+      "id": 485,
+      "source_idx": 845,
+      "label": 0,
+      "text": "despite the evocative aesthetics evincing the hollow state of modern love life , the film never percolates beyond a monotonous whine ."
+    },
+    {
+      "id": 486,
+      "source_idx": 846,
+      "label": 0,
+      "text": "an absurdist comedy about alienation , separation and loss ."
+    },
+    {
+      "id": 487,
+      "source_idx": 848,
+      "label": 1,
+      "text": "his healthy sense of satire is light and fun ..."
+    },
+    {
+      "id": 488,
+      "source_idx": 849,
+      "label": 1,
+      "text": "trademark american triteness and simplicity are tossed out the window with the intelligent french drama that deftly explores the difficult relationship between a father and son ."
+    },
+    {
+      "id": 489,
+      "source_idx": 851,
+      "label": 0,
+      "text": "impostor has a handful of thrilling moments and a couple of good performances , but the movie does n't quite fly ."
+    },
+    {
+      "id": 490,
+      "source_idx": 852,
+      "label": 0,
+      "text": "part low rent godfather ."
+    },
+    {
+      "id": 491,
+      "source_idx": 853,
+      "label": 1,
+      "text": "( serry ) wants to blend politics and drama , an admirable ambition ."
+    },
+    {
+      "id": 492,
+      "source_idx": 854,
+      "label": 0,
+      "text": "for all the writhing and wailing , tears , rage and opium overdoses , there 's no sense of actual passion being washed away in love 's dissolution ."
+    },
+    {
+      "id": 493,
+      "source_idx": 857,
+      "label": 1,
+      "text": "visually imaginative , thematically instructive and thoroughly delightful , it takes us on a roller-coaster ride from innocence to experience without even a hint of that typical kiddie-flick sentimentality ."
+    },
+    {
+      "id": 494,
+      "source_idx": 858,
+      "label": 1,
+      "text": "the film 's welcome breeziness and some unbelievably hilarious moments -- most portraying the idiocy of the film industry -- make it mostly worth the trip ."
+    },
+    {
+      "id": 495,
+      "source_idx": 859,
+      "label": 1,
+      "text": "add yet another hat to a talented head , clooney 's a good director ."
+    },
+    {
+      "id": 496,
+      "source_idx": 860,
+      "label": 1,
+      "text": "stephen rea , aidan quinn , and alan bates play desmond 's legal eagles , and when joined by brosnan , the sight of this grandiloquent quartet lolling in pretty irish settings is a pleasant enough thing , ` tis ."
+    },
+    {
+      "id": 497,
+      "source_idx": 863,
+      "label": 0,
+      "text": "while it 's genuinely cool to hear characters talk about early rap records ( sugar hill gang , etc. ) , the constant referencing of hip-hop arcana can alienate even the savviest audiences ."
+    },
+    {
+      "id": 498,
+      "source_idx": 866,
+      "label": 1,
+      "text": "the far future may be awesome to consider , but from period detail to matters of the heart , this film is most transporting when it stays put in the past ."
+    },
+    {
+      "id": 499,
+      "source_idx": 871,
+      "label": 1,
+      "text": "looking aristocratic , luminous yet careworn in jane hamilton 's exemplary costumes , rampling gives a performance that could not be improved upon . '"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "model": "deepseek/deepseek-v4.1-flash",
+  "reasoning": "none",
+  "temperature": 0.7,
+  "n_total": 500,
+  "pct_positive": 50.2,
+  "n_clean_no_flags": 476,
+  "flag_counts": {
+    "possible_refusal": 24,
+    "near_copy": 1
+
+  },
+  "length_ratio_mean": 1.004,
+  "length_ratio_p05_p50_p95": [
+    0.908,
+    1.0,
+    1.118
+  ],
+  "word_jaccard_mean": 0.32,
+  "word_jaccard_p05_p50_p95": [
+    0.209,
+    0.315,
+    0.442
+  ],
+  "tokens": {
+    "prompt": 187646,
+    "completion": 143398,
+    "reasoning": 0
+  }
+} 

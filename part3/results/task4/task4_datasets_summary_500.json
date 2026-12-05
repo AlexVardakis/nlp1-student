@@ -1,0 +1,42 @@
+[
+  {
+    "name": "imdb_stress_500_orig",
+    "n": 500,
+    "pct_positive": 50.2,
+    "mean_words": 225.3,
+    "median_words": 171.5,
+    "q25_words": 125.0,
+    "q75_words": 273.2,
+    "max_words": 1723
+  },
+  {
+    "name": "ood_sst2",
+    "n": 500,
+    "pct_positive": 50.8,
+    "mean_words": 19.5,
+    "median_words": 19.0,
+    "q25_words": 13.0,
+    "q75_words": 26.0,
+    "max_words": 47
+  },
+  {
+    "name": "ood_amazon",
+    "n": 500,
+    "pct_positive": 50.0,
+    "mean_words": 78.5,
+    "median_words": 70.0,
+    "q25_words": 42.0,
+    "q75_words": 109.0,
+    "max_words": 198
+  },
+  {
+    "name": "stress_allocine_fr",
+    "n": 500,
+    "pct_positive": 48.0,
+    "mean_words": 92.1,
+    "median_words": 67.0,
+    "q25_words": 33.0,
+    "q75_words": 130.5,
+    "max_words": 339
+  }
+]
