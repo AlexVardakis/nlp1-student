@@ -1,0 +1,20 @@
+{
+  "enc_type": "lstm-meanmax",
+  "enc_kwargs": {
+    "hidden_size": 64,
+    "word_dropout": 0.0,
+    "pooling": "meanmax",
+    "bidirectional": true,
+    "freeze_embeddings": false,
+    "padding_idx": 0
+  },
+  "regressor_kwargs": {
+    "hidden_size1": 64,
+    "hidden_size2": 64,
+    "dropout": 0.3,
+    "num_classes": 2
+  },
+  "max_tokens": 512,
+  "vocab_size": 97990,
+  "emb_dim": 300
+}

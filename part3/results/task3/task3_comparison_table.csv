@@ -1,0 +1,7 @@
+key,Method,Short,Stage,Seeds,4k Acc Mean (%),Seed Std (%),Binomial SE (%),Bootstrap 95% CI,Macro-F1 (%),Invalid (%),% Pred Pos,Seed Flip (%),Errors (/4k),4k Eval (s),Speed (rev/s)
+p1_tfidf_mlp,P1: BPE-5k TF-IDF + 1-Layer MLP,P1: TF-IDF MLP,Project 1,3,88.33,0.025,0.508,"[87.33, 89.30]",88.32,0.0,50.68,1.52,467,1.14,3499.96
+p2_bilstm_ft300,P2: Step-4 BiLSTM + fastText-300d,P2: Step-4 BiLSTM,Project 2,3,89.49,1.0,0.485,"[88.55, 90.45]",89.46,0.0,53.84,10.42,420,7.29,548.48
+granite_2shot_ibm,"P3 Task 1: Granite-4.2-3B (2-shot, IBM preset)","Granite-3B (2-shot, T=1)",Project 3 (Task 1),3,94.38,0.047,0.364,"[93.67, 95.10]",94.59,0.442,50.77,1.98,224,39.54,101.16
+granite_2shot_greedy,"P3 Task 1: Granite-4.2-3B (2-shot, greedy)",Granite-3B (2-shot),Project 3 (Task 1),1,94.58,0.0,0.358,"[93.85, 95.25]",94.67,0.2,50.8,0.0,217,39.6,101.0
+qwen_2shot_greedy,"P3 Task 1: Qwen3.5-4B (2-shot, greedy)",Qwen3.5-4B (2-shot),Project 3 (Task 1),1,95.1,0.0,0.341,"[94.42, 95.75]",95.15,0.1,52.03,0.0,196,95.4,41.93
+qwen_lora_12k_0shot,"P3 Task 2: Qwen3.5-4B + LoRA (12k, 0-shot)",Qwen3.5-4B + LoRA (0-shot),Project 3 (Task 2),1,96.43,0.0,0.294,"[95.85, 96.97]",96.42,0.0,51.28,0.0,143,50.91,78.57

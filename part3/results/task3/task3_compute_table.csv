@@ -1,0 +1,7 @@
+key,Method,Hardware,GPU Req,Total Params,Trainable Params,Train Reviews,Train Time (s),Saved Artifact (MB),Base Weights (GB),Peak Mem (GB),Mem Type,4k Infer (s),Throughput (rev/s),Latency (ms/rev),4k Acc (%)
+p1_tfidf_mlp,P1: TF-IDF MLP,"Apple M3 Pro (CPU, 5 threads)",No,640386,640386,24904,13.4,2.767,0.0,1.02,CPU RAM (RSS),1.14,3499.96,0.29,88.33
+p2_bilstm_ft300,P2: Step-4 BiLSTM,"Apple M3 Pro (CPU, 5 threads)",No,29605130,29605130,24904,628.7,112.94,0.94,3.0,CPU RAM (RSS),7.29,548.48,1.82,89.49
+granite_2shot_ibm,"Granite-3B (2-shot, T=1)",NVIDIA A100-SXM4-40GB (vLLM BF16),Yes,3400000000,0,0,0.0,0.0,6.85,34.68,GPU VRAM (vLLM pool + KV),39.54,101.16,9.89,94.38
+granite_2shot_greedy,Granite-3B (2-shot),NVIDIA A100-SXM4-40GB (vLLM BF16),Yes,3400000000,0,0,0.0,0.0,6.85,34.68,GPU VRAM (vLLM pool + KV),39.6,101.0,9.9,94.58
+qwen_2shot_greedy,Qwen3.5-4B (2-shot),NVIDIA A100-SXM4-40GB (vLLM BF16),Yes,4226984960,0,0,0.0,0.0,7.94,34.1,GPU VRAM (vLLM pool + KV),95.4,41.93,23.85,95.1
+qwen_lora_12k_0shot,Qwen3.5-4B + LoRA (0-shot),NVIDIA A100-SXM4-40GB (HF BF16 train / vLLM eval),Yes,4226984960,21233664,12000,2441.9,100.11,7.94,17.17,GPU VRAM (HF alloc / 36.9 reserved),50.91,78.57,12.73,96.43
