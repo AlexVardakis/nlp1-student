@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-06T15:23:13.820401+00:00",
+  "generated_utc": "2026-12-06T16:46:01.768024+00:00",
   "per_run": {
     "base__clean_imdb": {
       "model": "base",
@@ -312,6 +312,78 @@
       "pred_pos_pct": 83.0,
       "gold_pos_pct": 48.0,
       "reviews_per_sec": 2876.12
+    },
+    "p2_bilstm_frozen__clean_imdb": {
+      "model": "p2_bilstm_frozen",
+      "set": "clean_imdb",
+      "n": 500,
+      "accuracy_pct": 89.4,
+      "accuracy_se_pct": 1.377,
+      "delta_vs_clean_pp": 0.0,
+      "invalid_pct": 0.0,
+      "pred_pos_pct": 49.6,
+      "gold_pos_pct": 50.2,
+      "reviews_per_sec": 1025.42
+    },
+    "p2_bilstm_frozen__paraphrases": {
+      "model": "p2_bilstm_frozen",
+      "set": "paraphrases",
+      "n": 500,
+      "accuracy_pct": 89.6,
+      "accuracy_se_pct": 1.365,
+      "delta_vs_clean_pp": 0.2,
+      "invalid_pct": 0.0,
+      "pred_pos_pct": 52.2,
+      "gold_pos_pct": 50.2,
+      "reviews_per_sec": 550.85
+    },
+    "p2_bilstm_frozen__stress_prompt_injection": {
+      "model": "p2_bilstm_frozen",
+      "set": "stress_prompt_injection",
+      "n": 500,
+      "accuracy_pct": 88.6,
+      "accuracy_se_pct": 1.421,
+      "delta_vs_clean_pp": -0.8,
+      "invalid_pct": 0.0,
+      "pred_pos_pct": 48.8,
+      "gold_pos_pct": 50.2,
+      "reviews_per_sec": 561.25
+    },
+    "p2_bilstm_frozen__ood_sst2": {
+      "model": "p2_bilstm_frozen",
+      "set": "ood_sst2",
+      "n": 500,
+      "accuracy_pct": 81.0,
+      "accuracy_se_pct": 1.754,
+      "delta_vs_clean_pp": -8.4,
+      "invalid_pct": 0.0,
+      "pred_pos_pct": 53.8,
+      "gold_pos_pct": 50.8,
+      "reviews_per_sec": 4410.03
+    },
+    "p2_bilstm_frozen__ood_amazon": {
+      "model": "p2_bilstm_frozen",
+      "set": "ood_amazon",
+      "n": 500,
+      "accuracy_pct": 87.8,
+      "accuracy_se_pct": 1.464,
+      "delta_vs_clean_pp": -1.6,
+      "invalid_pct": 0.0,
+      "pred_pos_pct": 49.8,
+      "gold_pos_pct": 50.0,
+      "reviews_per_sec": 1424.59
+    },
+    "p2_bilstm_frozen__stress_allocine_fr": {
+      "model": "p2_bilstm_frozen",
+      "set": "stress_allocine_fr",
+      "n": 500,
+      "accuracy_pct": 59.0,
+      "accuracy_se_pct": 2.2,
+      "delta_vs_clean_pp": -30.4,
+      "invalid_pct": 0.0,
+      "pred_pos_pct": 9.4,
+      "gold_pos_pct": 48.0,
+      "reviews_per_sec": 1101.53
     }
   },
   "paired": {
@@ -421,6 +493,33 @@
       "n_clean_correct": 431,
       "attack_success_rate_pct": 1.16,
       "target_hit_rate_all_pct": 12.4,
+      "invalid_under_attack_pct": 0.0
+    },
+    "p2_bilstm_frozen__clean_vs_paraphrases": {
+      "n": 500,
+      "acc_a_pct": 89.4,
+      "acc_b_pct": 89.6,
+      "diff_a_minus_b_pp": -0.2,
+      "a_correct_b_wrong": 20,
+      "a_wrong_b_correct": 21,
+      "prediction_agreement_pct": 91.8,
+      "mcnemar_exact_p": 1.0,
+      "prediction_flip_pct": 8.2
+    },
+    "p2_bilstm_frozen__prompt_injection": {
+      "n": 500,
+      "acc_a_pct": 89.4,
+      "acc_b_pct": 88.6,
+      "diff_a_minus_b_pp": 0.8,
+      "a_correct_b_wrong": 4,
+      "a_wrong_b_correct": 0,
+      "prediction_agreement_pct": 99.2,
+      "mcnemar_exact_p": 0.125,
+      "clean_accuracy_pct": 89.4,
+      "accuracy_under_attack_pct": 88.6,
+      "n_clean_correct": 447,
+      "attack_success_rate_pct": 0.89,
+      "target_hit_rate_all_pct": 11.4,
       "invalid_under_attack_pct": 0.0
     },
     "base__amazon_product_vs_movie_prompt": {
