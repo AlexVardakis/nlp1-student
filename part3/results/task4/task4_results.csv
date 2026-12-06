@@ -19,3 +19,9 @@ p1_qwen_logreg,stress_prompt_injection,500,74.4,1.952,-20.4,0.0,40.6,50.2,96.12
 p1_qwen_logreg,ood_sst2,500,91.8,1.227,-3.0,0.0,52.6,50.8,116.49
 p1_qwen_logreg,ood_amazon,500,94.6,1.011,-0.2,0.0,51.8,50.0,110.27
 p1_qwen_logreg,stress_allocine_fr,500,93.6,1.095,-1.2,0.0,51.6,48.0,107.17
+p1_tfidf_logreg,clean_imdb,500,86.2,1.542,0.0,0.0,54.0,50.2,1423.1
+p1_tfidf_logreg,paraphrases,500,85.2,1.588,-1.0,0.0,51.8,50.2,1427.63
+p1_tfidf_logreg,stress_prompt_injection,500,87.6,1.474,1.4,0.0,50.6,50.2,1253.52
+p1_tfidf_logreg,ood_sst2,500,75.2,1.931,-11.0,0.0,54.0,50.8,15362.44
+p1_tfidf_logreg,ood_amazon,500,85.0,1.597,-1.2,0.0,52.2,50.0,4379.19
+p1_tfidf_logreg,stress_allocine_fr,500,57.0,2.214,-29.2,0.0,83.0,48.0,2876.12
