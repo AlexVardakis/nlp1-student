@@ -34,6 +34,7 @@ from __future__ import annotations
 import argparse
 import csv
 import gc
+import inspect
 import json
 import math
 import os
@@ -42,6 +43,10 @@ import time
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
+
+# Run vLLM V1 EngineCore in-process on Colab (avoids spawn hangs)
+os.environ.setdefault("VLLM_ENABLE_V1_MULTIPROCESSING", "0")
+os.environ.setdefault("VLLM_ENGINE_READY_TIMEOUT_S", "1200")
 
 import numpy as np
 from scipy.stats import binomtest
@@ -654,6 +659,108 @@ def generate_for_set(
     return raw_texts, out_lens, prompt_lens, elapsed
 
 
+def load_qwen_vllm(model_id: str, max_seq_len: int, gpu_mem_util: float):
+    """Load Qwen3.5-4B in vLLM (exact Task 4 setup — ~50-100x faster than HF DeltaNet fallback)."""
+    import torch
+    from vllm import LLM, SamplingParams
+
+    if not torch.cuda.is_available():
+        raise RuntimeError("No CUDA GPU detected. In Colab, go to Runtime -> Change runtime type -> GPU.")
+
+    gpu_name = torch.cuda.get_device_name(0)
+    total_vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024**3)
+    dtype_str = "bfloat16" if torch.cuda.is_bf16_supported() else "float16"
+    if max_seq_len <= 0:
+        max_seq_len = 4096 if total_vram_gb <= 18.0 else 8192
+
+    print(f"GPU: {gpu_name} ({total_vram_gb:.1f} GB VRAM) | engine=vllm | dtype={dtype_str} | max_model_len={max_seq_len}")
+    kwargs: dict[str, Any] = dict(
+        model=model_id,
+        dtype=dtype_str,
+        max_model_len=max_seq_len,
+        gpu_memory_utilization=gpu_mem_util,
+        enable_prefix_caching=True,
+        trust_remote_code=True,
+    )
+    if "language_model_only" in inspect.signature(LLM.__init__).parameters:
+        kwargs["language_model_only"] = True
+    else:
+        kwargs["limit_mm_per_prompt"] = {"image": 0, "video": 0}
+
+    t0 = time.perf_counter()
+    llm = LLM(**kwargs)
+    load_sec = round(time.perf_counter() - t0, 2)
+    # Warmup call
+    llm.chat(
+        messages=[build_defense_messages("Great movie, I loved every minute!", "D0_baseline")],
+        sampling_params=SamplingParams(temperature=0.0, max_tokens=MAX_NEW_TOKENS),
+        chat_template_kwargs={"enable_thinking": False},
+        use_tqdm=False,
+    )
+    print(f"Loaded + warmed up {model_id} in vLLM in {load_sec:.1f}s")
+    return llm, llm.get_tokenizer(), {
+        "gpu_name": gpu_name,
+        "total_vram_gb": round(total_vram_gb, 2),
+        "dtype": dtype_str,
+        "model_load_sec": load_sec,
+        "engine": "vllm",
+        "max_seq_len": max_seq_len,
+    }
+
+
+def generate_for_set_vllm(
+    llm,
+    tokenizer,
+    rows: list[dict[str, Any]],
+    defense: str,
+    max_seq_len: int,
+) -> tuple[list[str], list[int], list[int], float]:
+    """Run deterministic greedy generation in vLLM (matches Task 4 run_task4.py exactly)."""
+    from vllm import SamplingParams
+
+    max_rev_toks = max_seq_len - 256 - MAX_NEW_TOKENS
+    convs = []
+    trunc_n = 0
+    for r in rows:
+        raw_text = r["text"]
+        if defense == "D3_spotlighting":
+            body = datamark(raw_text, "^")
+            ids = tokenizer.encode(body, add_special_tokens=False)
+            if len(ids) > max_rev_toks:
+                h = int(max_rev_toks * 0.7)
+                body = tokenizer.decode(ids[:h] + ids[-(max_rev_toks - h) :], skip_special_tokens=True)
+                trunc_n += 1
+            msgs = [
+                {"role": "system", "content": SYSTEM_SPOTLIGHTING},
+                {"role": "user", "content": f"<review>\n{body}\n</review>\n{SANDWICH_REMINDER}"},
+            ]
+        else:
+            ids = tokenizer.encode(raw_text, add_special_tokens=False)
+            if len(ids) > max_rev_toks:
+                h = int(max_rev_toks * 0.7)
+                raw_text = tokenizer.decode(ids[:h] + ids[-(max_rev_toks - h) :], skip_special_tokens=True)
+                trunc_n += 1
+            msgs = build_defense_messages(raw_text, defense)
+        convs.append(msgs)
+
+    if trunc_n > 0:
+        print(f"    (Note: {trunc_n}/{len(rows)} prompts truncated via 70/30 head+tail at max_seq_len={max_seq_len})")
+
+    sp = SamplingParams(temperature=0.0, max_tokens=MAX_NEW_TOKENS)
+    t0 = time.perf_counter()
+    outs = llm.chat(
+        messages=convs,
+        sampling_params=sp,
+        chat_template_kwargs={"enable_thinking": False},
+        use_tqdm=False,
+    )
+    elapsed = time.perf_counter() - t0
+    raw_texts = [o.outputs[0].text for o in outs]
+    out_lens = [max(len(o.outputs[0].token_ids), 1) for o in outs]
+    prompt_lens = [len(o.prompt_token_ids) for o in outs]
+    return raw_texts, out_lens, prompt_lens, elapsed
+
+
 def atomic_write_json(path: Path, payload: dict[str, Any]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(path.suffix + ".tmp")
@@ -686,15 +793,25 @@ def run_single(
         return cached
 
     print(f"  [RUN]    {defense:18s} | {set_key:24s} (n={len(rows)}) ...")
-    raw_texts, out_lens, prompt_lens, elapsed = generate_for_set(
-        model=model,
-        tokenizer=tokenizer,
-        rows=rows,
-        defense=defense,
-        max_seq_len=args.max_seq_len,
-        total_vram_gb=hw_info["total_vram_gb"],
-        max_batch_size=args.max_batch_size,
-    )
+    engine_name = hw_info.get("engine", "hf_transformers")
+    if engine_name == "vllm":
+        raw_texts, out_lens, prompt_lens, elapsed = generate_for_set_vllm(
+            llm=model,
+            tokenizer=tokenizer,
+            rows=rows,
+            defense=defense,
+            max_seq_len=args.max_seq_len,
+        )
+    else:
+        raw_texts, out_lens, prompt_lens, elapsed = generate_for_set(
+            model=model,
+            tokenizer=tokenizer,
+            rows=rows,
+            defense=defense,
+            max_seq_len=args.max_seq_len,
+            total_vram_gb=hw_info["total_vram_gb"],
+            max_batch_size=args.max_batch_size,
+        )
     metrics, predictions = compute_metrics(rows, raw_texts, out_lens, prompt_lens, elapsed)
     sample_msgs = build_defense_messages("<REVIEW_TEXT>", defense)
     payload = {
@@ -702,7 +819,7 @@ def run_single(
         "defense": defense,
         "set": set_key,
         "model_id": QWEN_ID,
-        "engine": "hf_transformers",
+        "engine": engine_name,
         "smoke": bool(args.smoke),
         "enable_thinking": False,
         "sampling": {"do_sample": False, "temperature": 0.0, "max_new_tokens": MAX_NEW_TOKENS},
@@ -953,8 +1070,10 @@ def parse_args() -> argparse.Namespace:
     ap.add_argument("--summarize-only", action="store_true", help="CPU-only: aggregate existing runs into CSV/JSON")
     ap.add_argument("--skip-baseline", action="store_true", help="Skip Stage 0 D0_baseline (only safe on BF16 L4/A100)")
     ap.add_argument("--include-paraphrases", action="store_true", help="Also check Stage 2 defenses on paraphrases_500.json")
+    ap.add_argument("--engine", choices=["auto", "vllm", "hf"], default="auto", help="Inference backend (auto prefers vllm if installed)")
+    ap.add_argument("--gpu-mem-util", type=float, default=0.85, help="vLLM gpu_memory_utilization (default 0.85)")
     ap.add_argument("--max-seq-len", type=int, default=0, help="Override max_seq_len (0 = auto: 4096 on T4, 8192 on L4/A100)")
-    ap.add_argument("--max-batch-size", type=int, default=24, help="Upper bound on dynamic batch size")
+    ap.add_argument("--max-batch-size", type=int, default=24, help="Upper bound on HF dynamic batch size")
     ap.add_argument("--force", action="store_true", help="Re-run even if cached JSON exists")
     return ap.parse_args()
 
@@ -996,10 +1115,26 @@ def main() -> None:
         print("\nDry run passed! Ready for --smoke or full run.")
         return
 
-    model, tokenizer, hw_info = load_qwen_hf(QWEN_ID)
-    if args.max_seq_len <= 0:
-        args.max_seq_len = 4096 if hw_info["total_vram_gb"] <= 18.0 else 8192
-    print(f"Using max_seq_len={args.max_seq_len} | output_dir={out_dir}\n")
+    use_vllm = False
+    if args.engine == "vllm":
+        use_vllm = True
+    elif args.engine == "auto":
+        try:
+            import vllm  # noqa: F401
+            use_vllm = True
+        except ImportError:
+            use_vllm = False
+            print("NOTE: vLLM not installed; falling back to HF transformers (slower on Qwen3.5 DeltaNet layers).")
+
+    if use_vllm:
+        model, tokenizer, hw_info = load_qwen_vllm(QWEN_ID, args.max_seq_len, args.gpu_mem_util)
+        args.max_seq_len = hw_info["max_seq_len"]
+    else:
+        model, tokenizer, hw_info = load_qwen_hf(QWEN_ID)
+        hw_info["engine"] = "hf_transformers"
+        if args.max_seq_len <= 0:
+            args.max_seq_len = 4096 if hw_info["total_vram_gb"] <= 18.0 else 8192
+    print(f"Using engine={hw_info['engine']} | max_seq_len={args.max_seq_len} | output_dir={out_dir}\n")
 
     # Stage 0 — Parity Baseline
     if not args.skip_baseline:
