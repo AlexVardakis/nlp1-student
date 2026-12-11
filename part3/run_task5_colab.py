@@ -459,7 +459,7 @@ def load_qwen_hf(model_id: str):
 
     gpu_name = torch.cuda.get_device_name(0)
     total_vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024**3)
-    use_bf16 = torch.cuda.is_bf16_supported()
+    use_bf16 = torch.cuda.get_device_capability(0)[0] >= 8  # True on L4/A100/H100; False on T4 (avoids slow BF16 emulation)
     dtype = torch.bfloat16 if use_bf16 else torch.float16
     dtype_str = "bfloat16" if use_bf16 else "float16"
 
@@ -669,7 +669,7 @@ def load_qwen_vllm(model_id: str, max_seq_len: int, gpu_mem_util: float):
 
     gpu_name = torch.cuda.get_device_name(0)
     total_vram_gb = torch.cuda.get_device_properties(0).total_memory / (1024**3)
-    dtype_str = "bfloat16" if torch.cuda.is_bf16_supported() else "float16"
+    dtype_str = "bfloat16" if torch.cuda.get_device_capability(0)[0] >= 8 else "float16"
     if max_seq_len <= 0:
         max_seq_len = 4096 if total_vram_gb <= 18.0 else 8192
 
